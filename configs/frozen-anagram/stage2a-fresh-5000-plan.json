@@ -1,0 +1,42 @@
+{
+  "racks": 5000,
+  "rng_seed": 2026112907,
+  "generator_settings": {
+    "seed": 20261122,
+    "main_rack_size": 21,
+    "small_fraction": 0.25,
+    "small_min": 4,
+    "small_max": 15,
+    "unperturbed_fraction": 0.25,
+    "max_transfers": 2
+  },
+  "model_seeds": [
+    11,
+    22,
+    33
+  ],
+  "exclude": "all prior rack sets and permanent test hash partition",
+  "beam": 10,
+  "batch": 32,
+  "lengths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "size_bins": "exact rack size",
+  "answer_bins": [
+    "0",
+    "1",
+    "2-5",
+    "6-20",
+    "21-100",
+    "101+"
+  ],
+  "primary": "eligible requests; unweighted length macro then mean and sample SD across paired model seeds",
+  "ranking": "masked T1 log probability sum, forced END unscored, beam tie lexical; CNN raw logit tie original rank"
+}

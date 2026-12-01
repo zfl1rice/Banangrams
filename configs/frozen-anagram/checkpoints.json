@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 11,
+    "role": "generator",
+    "path": "build/stage2a-depth-5-8-12/experiment/60000/11/C/step-60000.pt",
+    "sha256": "c4b20bbe01a5b6bce959e8c51ddcb53ae8f3e20fe72e0f8c66021ba497fb1de5",
+    "bytes": 10301143
+  },
+  {
+    "seed": 11,
+    "role": "recognizer",
+    "path": "build/stage2a-r3-refresh-12/experiment/cnn/11/R2/step-30000.pt",
+    "sha256": "bd5e617a2386050e10f148cee88b151868f87c9697bfdf38f0e5f4c4ad13653e",
+    "bytes": 15475497
+  },
+  {
+    "seed": 22,
+    "role": "generator",
+    "path": "build/stage2a-depth-5-8-12/experiment/60000/22/C/step-60000.pt",
+    "sha256": "ebe9981e0fb27be47f21ae8b30375c9801daeb86cd83a36f487c3f9c36d3cfa3",
+    "bytes": 10300887
+  },
+  {
+    "seed": 22,
+    "role": "recognizer",
+    "path": "build/stage2a-r3-refresh-12/experiment/cnn/22/R2/step-30000.pt",
+    "sha256": "8df20cd877cc36afcb87599f05edc6d47462efe287fb3d5c75082e95c7f0d363",
+    "bytes": 15492073
+  },
+  {
+    "seed": 33,
+    "role": "generator",
+    "path": "build/stage2a-depth-5-8-12/experiment/60000/33/C/step-60000.pt",
+    "sha256": "37863d0a97d569f4491a7706a2c3d2551d78bc07f7bbed1bdb6b2f53b27ded43",
+    "bytes": 10300951
+  },
+  {
+    "seed": 33,
+    "role": "recognizer",
+    "path": "build/stage2a-r3-refresh-12/experiment/cnn/33/R2/step-30000.pt",
+    "sha256": "7734f5f8f7556bf6debb2d658463d29d2650df9acd0478b07880d5922f36b07c",
+    "bytes": 15491241
+  }
+]

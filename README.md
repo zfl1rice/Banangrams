@@ -182,3 +182,5 @@ Verified on Windows with the existing tools; no installation was needed:
 
 These checks cover the scaffold and trivial value types only. They do not
 exercise gameplay, inventory, validation, randomness, or completion rules.
+
+[Frozen single-rack anagram inference, manifests and reproduction](configs/frozen-anagram/README.md)

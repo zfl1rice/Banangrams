@@ -1,0 +1,3 @@
+Run from the Bananagrams repository root with the recorded virtual environment and frozen inputs. Choose an unused replay output path.
+.\.venv\Scripts\python.exe tools/fresh_rack_benchmark.py --source-manifest build/stage2a-fresh-5000/benchmark/provenance.json --output build/fresh-5000-replay
+.\.venv\Scripts\python.exe tools/fresh_rack_analysis.py --output build/fresh-5000-replay
