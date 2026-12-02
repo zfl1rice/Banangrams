@@ -53,3 +53,6 @@ __pycache__/
 !/data/lexicon/words.txt
 /tools/lexicon/
 /tests/test_lexicon_pipeline.py
+
+.env
+/.venv/

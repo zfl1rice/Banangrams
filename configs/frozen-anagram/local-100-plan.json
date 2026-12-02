@@ -1,0 +1,69 @@
+{
+  "models": {
+    "qwen3:8b": {
+      "prompt": "Find as many distinct English words of exactly {length} letters as you can form from this rack:\n\n{rack_letters}\n\nEvery word starts with the full rack. Within a word, use each letter at most as many times as it appears. Ordinary English words and their inflected forms are allowed. Exclude proper nouns, abbreviations, standalone prefixes or suffixes, and words requiring hyphens or apostrophes.\n\nYou may submit up to 50 distinct candidates for this length. Each distinct accepted word earns one point. You may return an empty array or submit fewer than 50 words. Work without tools, code, web search, or dictionary lookup.\n\nReturn one JSON object with the single key \"{length}\". Its value should be an array of uppercase words of that length, ordered most confident first. Return the complete answer in one message, with no commentary.",
+      "options": {
+        "num_ctx": 8192,
+        "num_predict": 4096,
+        "seed": 2026113001,
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "top_k": 20,
+        "min_p": 0
+      },
+      "timeout": 1200,
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "requests": 8,
+      "think": false,
+      "parameters": [
+        "repeat_penalty                 1",
+        "stop                           \"<|im_end|>\"",
+        "stop                           \"<|im_start|>\"",
+        "temperature                    0.6",
+        "top_k                          20",
+        "top_p                          0.95"
+      ],
+      "quantization": "Q4_K_M"
+    },
+    "gemma3:12b": {
+      "prompt": "Find as many distinct English words of lengths 2 through 9 as you can form from this rack:\n\n{rack_letters}\n\nEvery word starts with the full rack. Within a word, use each letter at most as many times as it appears. Ordinary English words and their inflected forms are allowed. Exclude proper nouns, abbreviations, standalone prefixes or suffixes, and words requiring hyphens or apostrophes.\n\nYou may submit up to 50 distinct candidates per length. Each distinct accepted word earns one point. You may leave a length empty or submit fewer than 50 words. Work without tools, code, web search, or dictionary lookup.\n\nReturn one JSON object with keys \"2\" through \"9\". Each value should be an array of uppercase words of that length, ordered most confident first. Return the complete answer in one message, with no commentary.",
+      "options": {
+        "num_ctx": 2048,
+        "num_predict": 948,
+        "seed": 2026113001,
+        "num_batch": 512
+      },
+      "timeout": 1200,
+      "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "requests": 1,
+      "think": null,
+      "parameters": [
+        "stop                           \"<end_of_turn>\"",
+        "temperature                    1",
+        "top_k                          64",
+        "top_p                          0.95"
+      ],
+      "quantization": "Q4_K_M"
+    }
+  },
+  "bootstrap": {
+    "seed": 2026113008,
+    "resamples": 10000,
+    "unit": "whole rack within size-group x third"
+  },
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "input_hashes": {
+    "build\\stage2a-fresh-5000\\benchmark\\racks.jsonl": "2a034187cdd3152245c98a62dab88991bacb02f165ee76d1398d5036b8e33e14",
+    "build\\stage2a-fresh-5000\\benchmark\\feasibility.csv": "2db7bb4bd4f19a2236432b1717fec55b7edc92c79f7d83a2f4ad771557c5a01a",
+    "C:\\Users\\zklu8\\Documents\\Banangrams\\data\\lexicon\\words.txt": "c3dd133b4e3fc6ebba7f65df38d2fb950a9caababa85c3396f7b872affa6d967",
+    "build\\local-anagram-pilot\\selection.json": "216829028dc1183745156b348be52a2965ff85b57998339bc81eb5a325d409cb",
+    "build\\local-anagram-calibration\\selection.json": "a2e0c95cfa12ff838c0b6894497bfee468a3e84ff7962285b5f63c68d3b97de8",
+    "build\\qwen-length-pilot\\plan.json": "93ec292811876912d4896da95235eae1a14fc4d7c47f06123629defeab26bb20",
+    "build\\qwen-length-pilot\\frozen.json": "6ea734a9b1cc88dcddfa56f87ec46c80e0b1da79983e0b7ac715844a2655bbae",
+    "build\\local-anagram-calibration\\plan.json": "c13d293591d5d3f71c6c09a323d3834416191933310ca9fb15d6116d6bb35f65",
+    "build\\local-anagram-calibration\\frozen.json": "4d03840bed3f14e08eec875fadede4264e59d3c0017998ca841189d8273ce008"
+  },
+  "structure": "one independent conversation per call; no retries or repairs; warmup excluded; score recoverable entries, all 100 racks; solver timing unavailable on matched single-rack protocol"
+}

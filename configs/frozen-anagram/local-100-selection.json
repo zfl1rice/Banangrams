@@ -1,0 +1,1937 @@
+{
+  "seed": 2026113007,
+  "excluded_ids": [
+    "03a8878558222b2c9434a46e6a4644bb7bf2c7b19e0157d12049810743422dc1",
+    "06eb34c9ee3cbd2197ae0f5df0523d8b26f0461f29e4a937f813917d340a3d43",
+    "25dea8c41a8c1ebb3f1b77777659c650551feb0c471cde40a9d55a05a93019dc",
+    "2bfc975a82db17e4032234a256de349843ea89fae5a8ca428a019e91952d331c",
+    "30f6cba95cafb8fda097a952134c60002cc953ea4d3a054f661b63d35c084a56",
+    "5a176dede251b57239d89b09bfd8fd777c0aa53994f59a5b61806728fcd572d7",
+    "5c1b9c8b4240fd9f00ed9b4128f9b593e81d9ce13ad840340d3bc038b20e0b88",
+    "74a22377f5a9d22168b637d06185123f936ce98ac9e43b0e154c7f60e198b4a1",
+    "827ff9d8758ec71b7fb0247502124210b50a5fc7d53d0570422c5457d61c3db5",
+    "867babc66ae04d1d902607f3f9b2b2b137f87ad3da5c301245915d60abd1a60f",
+    "88572d47917b2872794a20d338215e0a497332d8927581c2397fa14d0e66552f",
+    "9070854cef6da385963b99a9f2fbbf068c17b2822d21d4bf2487972b4135227d",
+    "97aebd09e522a00c5fea87559e3ccbd3f570c37e3d055781cc62d7a34555a52d",
+    "a330637198767e17597efdebfa17e53cc7171d450394b2e00fba2bbe485a3baf",
+    "ae5a5a75fc85453238a7d496fde82b65859253987b386e8c596904498ba87cc6",
+    "c31c316441081cf55d792cb0b5820b2c658116c6d30acd66e445b9f8f5c5337e",
+    "c61395269453e5f063a79416552644fb765127a5bbbc046b8a5af8450e4b12c6",
+    "caf57cc4b07192b23b19072580abd1b6ef25a9aac65ce495b7c2e27661e79b4d",
+    "f6bf464be08cece1ea4a9e3e905e85627483f79104dc833e5f369ec31dbd111d"
+  ],
+  "rule": "Positive-answer racks; ascending (feasible,id); floor(j*N/3) boundaries after exclusions; Python random.sample without replacement.",
+  "bounds": [
+    {
+      "group": "6-9",
+      "third": "low",
+      "start": 0,
+      "end_exclusive": 136,
+      "eligible": 408,
+      "first": "7c1a45867a6c8c78bb3b506bde9f74e2bd6ec934d81b860409fb15d092b593b9",
+      "last": "d57c50d26b921137f47c0d8932e35c0a795b9ba64311646a164ab3d254913af2",
+      "min_answers": 1,
+      "max_answers": 18,
+      "draw": 7
+    },
+    {
+      "group": "6-9",
+      "third": "middle",
+      "start": 136,
+      "end_exclusive": 272,
+      "eligible": 408,
+      "first": "1870dd756bc240ebadc8159abb0154a027eaa59a7676bbdd1f619c072c28094d",
+      "last": "7b1e9030e0c4d9c2ad63cb86514418a4fbf14803862c51b6e6f163c53745fbb8",
+      "min_answers": 19,
+      "max_answers": 45,
+      "draw": 6
+    },
+    {
+      "group": "6-9",
+      "third": "high",
+      "start": 272,
+      "end_exclusive": 408,
+      "eligible": 408,
+      "first": "7d9fe4230ee60b723fdff86f637955406a8547d758a8be26f73aac45d5c2cd54",
+      "last": "d7f27bbce79098439bc443eacac6a6977326611d598d40b874b1b2a20b280590",
+      "min_answers": 45,
+      "max_answers": 274,
+      "draw": 7
+    },
+    {
+      "group": "10-15",
+      "third": "low",
+      "start": 0,
+      "end_exclusive": 215,
+      "eligible": 645,
+      "first": "34e268f15aa425466a81ee5d4536f4ce274500412cc3d6a88e47d1f7630b7582",
+      "last": "8cd0f7b0ff186ce675d038418424c63714b648e9854cffaa7dd2c1d24e0230cb",
+      "min_answers": 1,
+      "max_answers": 136,
+      "draw": 7
+    },
+    {
+      "group": "10-15",
+      "third": "middle",
+      "start": 215,
+      "end_exclusive": 430,
+      "eligible": 645,
+      "first": "678a809e250fae18fcc1037bb683f4e513a9ee7de3549ccf1a0c7e86b304cb40",
+      "last": "a65a66a9bebf0efa90edc3c8a992827ab8c33f811f2e3435ecb7321d43a3b448",
+      "min_answers": 137,
+      "max_answers": 299,
+      "draw": 6
+    },
+    {
+      "group": "10-15",
+      "third": "high",
+      "start": 430,
+      "end_exclusive": 645,
+      "eligible": 645,
+      "first": "eed3288e793a041517316fa42d02d41b27d5031d01bac95076c6e28ed56dbffc",
+      "last": "aced5fb3902228dfc301b3b6399d9884ff3390371782fabecc06a18272508362",
+      "min_answers": 299,
+      "max_answers": 3487,
+      "draw": 7
+    },
+    {
+      "group": "21",
+      "third": "low",
+      "start": 0,
+      "end_exclusive": 1252,
+      "eligible": 3756,
+      "first": "37e513168cebfbbca5b5587ec1471b866c1eb595703b23d4c0ff59cd90bd2970",
+      "last": "6aac16c7a6a13f206fc6b6801534bd86c62b79539df5aaaa9c51ea57a0f7bfc4",
+      "min_answers": 133,
+      "max_answers": 1259,
+      "draw": 20
+    },
+    {
+      "group": "21",
+      "third": "middle",
+      "start": 1252,
+      "end_exclusive": 2504,
+      "eligible": 3756,
+      "first": "3756708f96330d874e6f6e78924a1303f06db3299d40b41622298c99c1f121a7",
+      "last": "0ecbc454675c41296307c654f8dfd4ecd5584ab336da06fdea5a52a84487715b",
+      "min_answers": 1260,
+      "max_answers": 2331,
+      "draw": 20
+    },
+    {
+      "group": "21",
+      "third": "high",
+      "start": 2504,
+      "end_exclusive": 3756,
+      "eligible": 3756,
+      "first": "883c4193b944fdb1d903ccad4ef11f4cbd6eeabbfffd2cd231a073885c973032",
+      "last": "8bdd5f08b16674cdc9c8e5c477e5de11331db28f045606e1eec05b4e9841b6d8",
+      "min_answers": 2331,
+      "max_answers": 10676,
+      "draw": 20
+    }
+  ],
+  "racks": [
+    {
+      "id": "1cb7bf31f22cedf36cbef3859f29c4d5d6122e48533ef788c53e910377911e64",
+      "size": 6,
+      "letters": "CIMNSZ",
+      "by_length": {
+        "2": 2,
+        "3": 5,
+        "4": 1,
+        "5": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 9,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "43e1b1221c8a6f3bc16bf561f4884c1a9b83a42789b945b50be753d77eb6b0fb",
+      "size": 7,
+      "letters": "AEEEIRX",
+      "by_length": {
+        "2": 5,
+        "3": 7,
+        "4": 0,
+        "5": 2,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 14,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "91b4955db8cfc4b6b29aa9ab0bcceaff136a4d2ebdff16436eb0ac100ead7a07",
+      "size": 6,
+      "letters": "ADOPUX",
+      "by_length": {
+        "2": 7,
+        "3": 6,
+        "4": 2,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 15,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "c3f832d48c9ef2ef680a96c4ce425dff02ede84aeba22179c8cf2d499023e8f4",
+      "size": 6,
+      "letters": "BRRTXY",
+      "by_length": {
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 2,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "af07defe0414d8dff7aacd16cdc98edb97e75bfd19402b771075463b999044bd",
+      "size": 6,
+      "letters": "EEFNPU",
+      "by_length": {
+        "2": 4,
+        "3": 7,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 12,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "3698a7335ce130d12495d5bfc3b16852d99025457ba8dce3220ae1f8a3e44d3a",
+      "size": 8,
+      "letters": "AAABEEFI",
+      "by_length": {
+        "2": 5,
+        "3": 5,
+        "4": 1,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 11,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "b1ab499483eecbe847fcce98aedcd19644751e37d47fc529a0fb4824fcd88962",
+      "size": 6,
+      "letters": "EIINOO",
+      "by_length": {
+        "2": 4,
+        "3": 3,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 7,
+      "group": "6-9",
+      "third": "low"
+    },
+    {
+      "id": "ab345173defd273e99e64e573827353fb4df940ccdfa42977a3fa5e48a7b9d96",
+      "size": 9,
+      "letters": "AAAFHHORS",
+      "by_length": {
+        "2": 6,
+        "3": 11,
+        "4": 14,
+        "5": 4,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 35,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "5ad18df40dcdc604bb275b80eb7cdc8eb9fd37786e5b462630be5975ef7c7052",
+      "size": 9,
+      "letters": "AGLMNNNOO",
+      "by_length": {
+        "2": 8,
+        "3": 12,
+        "4": 13,
+        "5": 5,
+        "6": 3,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 41,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "9aa232bb6f939ae04748473f1a4515e89566009b0856eb9513a04bbe7ccf9548",
+      "size": 9,
+      "letters": "AABIIINOP",
+      "by_length": {
+        "2": 10,
+        "3": 17,
+        "4": 3,
+        "5": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 31,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "29d3c450b46808752f3188b717f6180b04bcf121ac0a592e30f25924f6439f88",
+      "size": 9,
+      "letters": "DEFFIKVXY",
+      "by_length": {
+        "2": 4,
+        "3": 14,
+        "4": 9,
+        "5": 3,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 30,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "6beff62c6318e2472e156b73ac1163d298d21f980ddafab3c571110871bd82af",
+      "size": 8,
+      "letters": "AEIILTTU",
+      "by_length": {
+        "2": 6,
+        "3": 18,
+        "4": 15,
+        "5": 3,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 42,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "76a88cb71a30e6f7eee1864da190a9e0ced0ad346b68d88790483f58382b0c4f",
+      "size": 8,
+      "letters": "IJKKLNOR",
+      "by_length": {
+        "2": 5,
+        "3": 9,
+        "4": 15,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 29,
+      "group": "6-9",
+      "third": "middle"
+    },
+    {
+      "id": "49624b78f8297a31a9bc78c173b23cd3fabe134e80201e12f9ec185a67991959",
+      "size": 9,
+      "letters": "AEEFGMSTV",
+      "by_length": {
+        "2": 7,
+        "3": 30,
+        "4": 56,
+        "5": 20,
+        "6": 2,
+        "7": 1,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 116,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "5a28445b8daf42d5b2c5039ae43959d91e2d64a3b9cc6dae35bd33cc00f6bd31",
+      "size": 7,
+      "letters": "AAEOPRT",
+      "by_length": {
+        "2": 9,
+        "3": 32,
+        "4": 27,
+        "5": 8,
+        "6": 1,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 77,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "0ed03ae4378de2cffcf1d43b8c69302ca3885bf4951c2d331391bbfb1a23900d",
+      "size": 9,
+      "letters": "ABLNOORSU",
+      "by_length": {
+        "2": 10,
+        "3": 33,
+        "4": 53,
+        "5": 31,
+        "6": 5,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 132,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "70be0dcff38af36f9408d72ff6e7a4634171d1a778196770089d6f752e02fd96",
+      "size": 7,
+      "letters": "ABILORS",
+      "by_length": {
+        "2": 7,
+        "3": 19,
+        "4": 36,
+        "5": 17,
+        "6": 4,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 83,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "f367ec567bcf2e0c3d57c0ba4f98526dadff63bb111709ed927da853544f910a",
+      "size": 9,
+      "letters": "AEEHMRSUV",
+      "by_length": {
+        "2": 9,
+        "3": 30,
+        "4": 55,
+        "5": 39,
+        "6": 13,
+        "7": 2,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 148,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "7cd6427d1f7aaf20c5563e56810798dd4351e3e709c1d04a0110d891d62b6c5a",
+      "size": 8,
+      "letters": "AEILNOTV",
+      "by_length": {
+        "2": 13,
+        "3": 40,
+        "4": 64,
+        "5": 27,
+        "6": 5,
+        "7": 4,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 153,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "55265a09a0abed4f1b27936bc60301c46a9ed447eb914f817136fa9f157f475c",
+      "size": 9,
+      "letters": "AEEGIOORT",
+      "by_length": {
+        "2": 10,
+        "3": 37,
+        "4": 32,
+        "5": 18,
+        "6": 7,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 104,
+      "group": "6-9",
+      "third": "high"
+    },
+    {
+      "id": "31f110ea5a6411886944b46b3aeca94567bab3479a3d20b999134ea89e806e91",
+      "size": 12,
+      "letters": "CDGHIOOQRRVZ",
+      "by_length": {
+        "2": 8,
+        "3": 19,
+        "4": 15,
+        "5": 7,
+        "6": 2,
+        "7": 2,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 53,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "b3eb16038c1487c3ffb9734d1d283e4fc88403c91c19a85543ab142c8a43b5f5",
+      "size": 11,
+      "letters": "AAABEEEFINZ",
+      "by_length": {
+        "2": 8,
+        "3": 18,
+        "4": 10,
+        "5": 1,
+        "6": 2,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 39,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "b06563fed178af979285b9b5b45378deee976624ae007ad4141a9e31800b33ba",
+      "size": 11,
+      "letters": "AEEEEJLLOQV",
+      "by_length": {
+        "2": 2,
+        "3": 10,
+        "4": 10,
+        "5": 4,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 26,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "bd2e32a8aec68e3af36b0cde6dc1a1db7e9fae04be7ad72f35903a42e01079a3",
+      "size": 14,
+      "letters": "AAABEEFIIIJOSU",
+      "by_length": {
+        "2": 10,
+        "3": 24,
+        "4": 23,
+        "5": 8,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 65,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "11d655a4ee73e7cbdf709461f5e72c886645dc344e9f0f72c2016b09bf00ca3a",
+      "size": 10,
+      "letters": "AFIJLLNRRY",
+      "by_length": {
+        "2": 6,
+        "3": 21,
+        "4": 25,
+        "5": 13,
+        "6": 3,
+        "7": 2,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 70,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "27054cd7d2c961c0cf3391d8bc58eed5219859b897ec3df76fe730506949678b",
+      "size": 13,
+      "letters": "AAAAAEFGINTWZ",
+      "by_length": {
+        "2": 12,
+        "3": 43,
+        "4": 45,
+        "5": 15,
+        "6": 6,
+        "7": 1,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 122,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "e72cef772dc949e3ed3cb6130d66e071960cf7a63a17ddbaf7df190d3fa6ed80",
+      "size": 10,
+      "letters": "ADEJOOQRRU",
+      "by_length": {
+        "2": 4,
+        "3": 21,
+        "4": 23,
+        "5": 10,
+        "6": 6,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 64,
+      "group": "10-15",
+      "third": "low"
+    },
+    {
+      "id": "18b23a0107ed3cc50dc87fe90f6d9181d7d48d86ac007803807f594417da47f0",
+      "size": 13,
+      "letters": "AAACDDELNNRVZ",
+      "by_length": {
+        "2": 6,
+        "3": 32,
+        "4": 58,
+        "5": 47,
+        "6": 33,
+        "7": 12,
+        "8": 2,
+        "9": 0
+      },
+      "feasible": 190,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "4ca16ac7bce4888698c0ff2fbbfa194e5adb531c69c7db50f019368ea3c4e695",
+      "size": 13,
+      "letters": "AACDEIIIMOOTW",
+      "by_length": {
+        "2": 16,
+        "3": 59,
+        "4": 70,
+        "5": 30,
+        "6": 12,
+        "7": 5,
+        "8": 1,
+        "9": 1
+      },
+      "feasible": 194,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "8a46f70109f916e5474bbd8a8e6515360eeaecd1dbe0b02254e73c8dbfd24699",
+      "size": 10,
+      "letters": "ABCEGIILOR",
+      "by_length": {
+        "2": 9,
+        "3": 55,
+        "4": 77,
+        "5": 40,
+        "6": 17,
+        "7": 5,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 203,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "98d248a3a6939093cdd68b0be0c66842170134096e80d2918d7b9661ccbac833",
+      "size": 13,
+      "letters": "AAADEFGIOOSWW",
+      "by_length": {
+        "2": 13,
+        "3": 50,
+        "4": 68,
+        "5": 32,
+        "6": 16,
+        "7": 5,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 184,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "9d332e0f67c186d2b330b1ef8144199c3db5f6ae9ecf68da8a640555c79f007e",
+      "size": 14,
+      "letters": "AIKLNNNOOTTUVW",
+      "by_length": {
+        "2": 12,
+        "3": 59,
+        "4": 78,
+        "5": 23,
+        "6": 12,
+        "7": 6,
+        "8": 3,
+        "9": 1
+      },
+      "feasible": 194,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "f83b2bc6cb76742e834928b2d964dd2d01a044547e02c87af7491ad5f20bfcb0",
+      "size": 12,
+      "letters": "AAEFHMOOQRSS",
+      "by_length": {
+        "2": 13,
+        "3": 35,
+        "4": 77,
+        "5": 62,
+        "6": 26,
+        "7": 5,
+        "8": 0,
+        "9": 0
+      },
+      "feasible": 218,
+      "group": "10-15",
+      "third": "middle"
+    },
+    {
+      "id": "d545b9bf8b53bafbc98ef7821b9682f58ded4ff43585f0aa0b671ae53de92bc7",
+      "size": 15,
+      "letters": "ABDEEEFGIILPVWX",
+      "by_length": {
+        "2": 15,
+        "3": 80,
+        "4": 126,
+        "5": 80,
+        "6": 38,
+        "7": 10,
+        "8": 3,
+        "9": 0
+      },
+      "feasible": 352,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "00eee80d3a29fafe8e2d2399036a941f0802b4faa3dbb6cb95983674683cfb92",
+      "size": 12,
+      "letters": "ACEIJKLMNRUW",
+      "by_length": {
+        "2": 13,
+        "3": 69,
+        "4": 154,
+        "5": 71,
+        "6": 59,
+        "7": 28,
+        "8": 3,
+        "9": 1
+      },
+      "feasible": 398,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "6e1253331dbbd64643012bb11d3120d36acbed320564f7fc2fb283e2ef675316",
+      "size": 13,
+      "letters": "ACDEEHINORRST",
+      "by_length": {
+        "2": 22,
+        "3": 120,
+        "4": 305,
+        "5": 438,
+        "6": 471,
+        "7": 334,
+        "8": 173,
+        "9": 60
+      },
+      "feasible": 1923,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "80e70ee6aab6a5b2fc2e2fc8bd876ef7f7687ba880f0660c9714a04eeb5a79f5",
+      "size": 15,
+      "letters": "CDEEEGIILLOOSTT",
+      "by_length": {
+        "2": 11,
+        "3": 61,
+        "4": 146,
+        "5": 113,
+        "6": 84,
+        "7": 53,
+        "8": 15,
+        "9": 8
+      },
+      "feasible": 491,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "0dc2fe94f913a74e05a0898922767f50b8469516fda617a7d5cdd9939816d071",
+      "size": 13,
+      "letters": "DEFIIILNPRSTZ",
+      "by_length": {
+        "2": 11,
+        "3": 62,
+        "4": 143,
+        "5": 148,
+        "6": 101,
+        "7": 35,
+        "8": 19,
+        "9": 2
+      },
+      "feasible": 521,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "03f74c51605f03292ea9f497ca004d41ac6401819e6d9cc4649637c6abc3cd9c",
+      "size": 14,
+      "letters": "BBEEGINNRSTTTU",
+      "by_length": {
+        "2": 10,
+        "3": 65,
+        "4": 128,
+        "5": 139,
+        "6": 105,
+        "7": 86,
+        "8": 47,
+        "9": 17
+      },
+      "feasible": 597,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "10aa1fca6193c9dc4b0542667500443c819a962ea72764985e741327139e2d63",
+      "size": 12,
+      "letters": "ADEIJNOOQSTY",
+      "by_length": {
+        "2": 21,
+        "3": 75,
+        "4": 108,
+        "5": 79,
+        "6": 24,
+        "7": 11,
+        "8": 2,
+        "9": 0
+      },
+      "feasible": 320,
+      "group": "10-15",
+      "third": "high"
+    },
+    {
+      "id": "98f974dc2b9ecfbe0f0e420d22d4c57a050ddc3332ecdad3f47f635ef1614048",
+      "size": 21,
+      "letters": "AGILLNNOORRRTTUUVWXXY",
+      "by_length": {
+        "2": 21,
+        "3": 114,
+        "4": 192,
+        "5": 167,
+        "6": 119,
+        "7": 79,
+        "8": 46,
+        "9": 22
+      },
+      "feasible": 760,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "e1d497a8a4244ff76f81b1e8c8eb52b17f1029de351a854e40ae8c92c323432e",
+      "size": 21,
+      "letters": "CEEEEEIIIMNNOPSUVVWXZ",
+      "by_length": {
+        "2": 20,
+        "3": 92,
+        "4": 142,
+        "5": 118,
+        "6": 71,
+        "7": 44,
+        "8": 16,
+        "9": 4
+      },
+      "feasible": 507,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "657546a877c0212093ef42f7f2670632159adbcab25987b5805c499f65a520e1",
+      "size": 21,
+      "letters": "ABCEEEEEHHIIIKNOORRRZ",
+      "by_length": {
+        "2": 13,
+        "3": 65,
+        "4": 143,
+        "5": 112,
+        "6": 108,
+        "7": 46,
+        "8": 11,
+        "9": 3
+      },
+      "feasible": 501,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "ff71b5f11e4d7beceb01c0123de69ff1664c110f1a8b52445afc8ac4ec1ff7ad",
+      "size": 21,
+      "letters": "BCEEEEEEILOOORRTUVVWX",
+      "by_length": {
+        "2": 12,
+        "3": 81,
+        "4": 140,
+        "5": 126,
+        "6": 90,
+        "7": 50,
+        "8": 27,
+        "9": 8
+      },
+      "feasible": 534,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "cd6a897f7ec9b0f676f3c83095314b89118457d1822118bc1f0b56f2f90d3bc0",
+      "size": 21,
+      "letters": "ADEEFJKLMNNRRRTTVVXXZ",
+      "by_length": {
+        "2": 13,
+        "3": 85,
+        "4": 184,
+        "5": 145,
+        "6": 182,
+        "7": 64,
+        "8": 28,
+        "9": 4
+      },
+      "feasible": 705,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "8b397a4cfe1f4b561de206ca195124748b4e4bfe17c104336b1109eb93156a04",
+      "size": 21,
+      "letters": "AAAEEGIIKLNRRRTTTVVVX",
+      "by_length": {
+        "2": 15,
+        "3": 81,
+        "4": 157,
+        "5": 160,
+        "6": 175,
+        "7": 150,
+        "8": 85,
+        "9": 34
+      },
+      "feasible": 857,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "8c888e62ed9803931fdde9a877bc7e88cbcd4070677bf6a08c35b593237e11e8",
+      "size": 21,
+      "letters": "AAACEEEEEGIJLNORUVXYZ",
+      "by_length": {
+        "2": 21,
+        "3": 113,
+        "4": 235,
+        "5": 253,
+        "6": 215,
+        "7": 140,
+        "8": 63,
+        "9": 26
+      },
+      "feasible": 1066,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "4f626fe9e9c9ee4995cbc1905703d9406249dee0985e773eb44139561de2b659",
+      "size": 21,
+      "letters": "DDDGGIKLLNOOORRRTWXZZ",
+      "by_length": {
+        "2": 14,
+        "3": 66,
+        "4": 116,
+        "5": 45,
+        "6": 23,
+        "7": 20,
+        "8": 9,
+        "9": 0
+      },
+      "feasible": 293,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "2789ba60f0ab9cfe8e162dffedd3b8eca434ea9402de17779676914e504114d9",
+      "size": 21,
+      "letters": "AAACDEEGIIJLNNNOOUUVZ",
+      "by_length": {
+        "2": 15,
+        "3": 93,
+        "4": 198,
+        "5": 189,
+        "6": 183,
+        "7": 145,
+        "8": 75,
+        "9": 54
+      },
+      "feasible": 952,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "dd9f3f4a0416999ad6dae1e43e8a602d8a6de25d2672f5b60c6a99cd189cb18e",
+      "size": 21,
+      "letters": "AAAAAACDGIIOOORSTTVYY",
+      "by_length": {
+        "2": 19,
+        "3": 81,
+        "4": 156,
+        "5": 150,
+        "6": 73,
+        "7": 34,
+        "8": 21,
+        "9": 7
+      },
+      "feasible": 541,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "310b2fe826b325ff758020a5fc7e7f4b076e50d106854e51ca6e11c452880c81",
+      "size": 21,
+      "letters": "AAABDEEEFJLMNNNOPQSSV",
+      "by_length": {
+        "2": 22,
+        "3": 110,
+        "4": 300,
+        "5": 311,
+        "6": 225,
+        "7": 117,
+        "8": 88,
+        "9": 23
+      },
+      "feasible": 1196,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "3edea64177b2dc556a342e2f61aa899c43f862d02c013fd83235db8d8dbc7f43",
+      "size": 21,
+      "letters": "AAACEIIIJLMMOOOOPQSST",
+      "by_length": {
+        "2": 22,
+        "3": 106,
+        "4": 296,
+        "5": 287,
+        "6": 181,
+        "7": 142,
+        "8": 81,
+        "9": 21
+      },
+      "feasible": 1136,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "043caafc1b3d1da2058b010ab912ee3257b57e229116518c5c55411edad9b5f6",
+      "size": 21,
+      "letters": "ABDFFIIIIIJLMNOPRRRTY",
+      "by_length": {
+        "2": 29,
+        "3": 163,
+        "4": 259,
+        "5": 184,
+        "6": 144,
+        "7": 67,
+        "8": 49,
+        "9": 13
+      },
+      "feasible": 908,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "3de30ba3feb74179665c0d0d55955350ce53a824fc8a014368339647afaac649",
+      "size": 21,
+      "letters": "AAAAAEEIIIIJNOORSSTWZ",
+      "by_length": {
+        "2": 18,
+        "3": 90,
+        "4": 205,
+        "5": 236,
+        "6": 189,
+        "7": 94,
+        "8": 42,
+        "9": 18
+      },
+      "feasible": 892,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "b097069cc50453abfd9a33659c6c8dfc7394cb7c76080a13a97ce3cac0b7711e",
+      "size": 21,
+      "letters": "AAAADEEEEEFFIJLMMPRTW",
+      "by_length": {
+        "2": 19,
+        "3": 113,
+        "4": 262,
+        "5": 203,
+        "6": 203,
+        "7": 111,
+        "8": 30,
+        "9": 8
+      },
+      "feasible": 949,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "bbfc3ecb83ac7397cf8999d7572e827b08ef1c0c26ce4ffb58561c9dd0357ec5",
+      "size": 21,
+      "letters": "AAABEEEIIIKNORTTTTUVW",
+      "by_length": {
+        "2": 18,
+        "3": 121,
+        "4": 219,
+        "5": 158,
+        "6": 138,
+        "7": 84,
+        "8": 29,
+        "9": 25
+      },
+      "feasible": 792,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "ca0e814aef3cfefa31ac92fec70e87a95768d380d4cbeae392a05f6b55ce1699",
+      "size": 21,
+      "letters": "DGGINOOOQRRSSSTTUWYYZ",
+      "by_length": {
+        "2": 17,
+        "3": 86,
+        "4": 198,
+        "5": 214,
+        "6": 118,
+        "7": 71,
+        "8": 41,
+        "9": 10
+      },
+      "feasible": 755,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "c38b96bacb4df4acfc16f776c2dba5acac369a8dcc2c6b44b6e26bf7f77c9393",
+      "size": 21,
+      "letters": "CDDEHIIIJJKLLMPRRTVVX",
+      "by_length": {
+        "2": 13,
+        "3": 63,
+        "4": 138,
+        "5": 135,
+        "6": 84,
+        "7": 53,
+        "8": 13,
+        "9": 3
+      },
+      "feasible": 502,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "cf24212b2c6271fbf2a50e6951ddc6ff4de669db1ba895d8d2be1bdad5ce6d00",
+      "size": 21,
+      "letters": "BEEEFGIKMNNNOOOPQRRTT",
+      "by_length": {
+        "2": 21,
+        "3": 117,
+        "4": 208,
+        "5": 158,
+        "6": 180,
+        "7": 151,
+        "8": 64,
+        "9": 42
+      },
+      "feasible": 941,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "7cc2c9adecca3e35333f5c0ff353aac26034c0caa103f92353416e172567d188",
+      "size": 21,
+      "letters": "AAACDEGIIJNOOPPQSUUVY",
+      "by_length": {
+        "2": 26,
+        "3": 152,
+        "4": 304,
+        "5": 313,
+        "6": 254,
+        "7": 131,
+        "8": 50,
+        "9": 10
+      },
+      "feasible": 1240,
+      "group": "21",
+      "third": "low"
+    },
+    {
+      "id": "2e9976b0a8394c67aff7b09ea2413e1ce73d60ca9203d1eaeb6c240bc0ee8d50",
+      "size": 21,
+      "letters": "AAEEGGIIILLNOORRSTXYY",
+      "by_length": {
+        "2": 28,
+        "3": 136,
+        "4": 357,
+        "5": 471,
+        "6": 494,
+        "7": 420,
+        "8": 269,
+        "9": 131
+      },
+      "feasible": 2306,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "ee0652efe45bbddfac6a770c7c5c213b5035aaeaed539b7c871e320365f83912",
+      "size": 21,
+      "letters": "ABEEEEEIILMNPPSSSTUUW",
+      "by_length": {
+        "2": 25,
+        "3": 144,
+        "4": 393,
+        "5": 433,
+        "6": 354,
+        "7": 264,
+        "8": 161,
+        "9": 76
+      },
+      "feasible": 1850,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "70c52ba1b822fde29c83d4d39d873596094fe06933f87be03be68c084132e3b4",
+      "size": 21,
+      "letters": "AACDEEFFIIKLMMNNPQRUW",
+      "by_length": {
+        "2": 22,
+        "3": 151,
+        "4": 428,
+        "5": 399,
+        "6": 525,
+        "7": 321,
+        "8": 156,
+        "9": 76
+      },
+      "feasible": 2078,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "ce877e06770c557ad5e33ceac034ca98a4e18a5d4a79c5d59f004ffcf662fae9",
+      "size": 21,
+      "letters": "AAACDDEEEEFGGNNOORTTU",
+      "by_length": {
+        "2": 15,
+        "3": 136,
+        "4": 229,
+        "5": 234,
+        "6": 320,
+        "7": 175,
+        "8": 123,
+        "9": 66
+      },
+      "feasible": 1298,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "639597a7befa0bcfb2eb54fab9c4f0924bea4721b8932c30cb4dbc1ee22d3876",
+      "size": 21,
+      "letters": "AAABDDEEEHIKMMNOOOSUY",
+      "by_length": {
+        "2": 31,
+        "3": 158,
+        "4": 334,
+        "5": 351,
+        "6": 285,
+        "7": 141,
+        "8": 70,
+        "9": 26
+      },
+      "feasible": 1396,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "986382db7aaa38d685cf87bbb0b9a94114963d12222eeae1231d8ee8f47665b9",
+      "size": 21,
+      "letters": "AAACDDEEEGIINOOSTTUUZ",
+      "by_length": {
+        "2": 22,
+        "3": 128,
+        "4": 282,
+        "5": 309,
+        "6": 335,
+        "7": 268,
+        "8": 160,
+        "9": 78
+      },
+      "feasible": 1582,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "937b4980cfa0957e3c2a3ca1e49da35a9cce54a89b03fc62a72233317907b649",
+      "size": 21,
+      "letters": "AABBDDEEEIIJLMOORRTVV",
+      "by_length": {
+        "2": 21,
+        "3": 125,
+        "4": 298,
+        "5": 315,
+        "6": 358,
+        "7": 255,
+        "8": 152,
+        "9": 58
+      },
+      "feasible": 1582,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "cd75b2b35d300fd45bb9ee3cf41bb8c13cf1fad871f2b07c9eb581701c22d82a",
+      "size": 21,
+      "letters": "AABDDDEEEIJLLMRRSTVVV",
+      "by_length": {
+        "2": 18,
+        "3": 106,
+        "4": 336,
+        "5": 466,
+        "6": 502,
+        "7": 406,
+        "8": 220,
+        "9": 84
+      },
+      "feasible": 2138,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "d4464df94281098c848513b1c7d83f5bd5320e6823d92c6673e2169f55d3c23c",
+      "size": 21,
+      "letters": "ABDEEEIJNNOOOOQRSTUUZ",
+      "by_length": {
+        "2": 24,
+        "3": 152,
+        "4": 384,
+        "5": 477,
+        "6": 498,
+        "7": 359,
+        "8": 188,
+        "9": 68
+      },
+      "feasible": 2150,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "f1cbb85892cfe0d6893609c8529855dd872c436486240da90d2a1b9e1e7d5919",
+      "size": 21,
+      "letters": "AAEEEIIKLLNNNOOPRTVXY",
+      "by_length": {
+        "2": 27,
+        "3": 150,
+        "4": 330,
+        "5": 302,
+        "6": 273,
+        "7": 181,
+        "8": 109,
+        "9": 65
+      },
+      "feasible": 1437,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "4057e0060aee26267118b50394a3997448d30a961c9a53000fed824767188f87",
+      "size": 21,
+      "letters": "AACCEGIJMMOOORRRSTUUW",
+      "by_length": {
+        "2": 22,
+        "3": 147,
+        "4": 333,
+        "5": 377,
+        "6": 321,
+        "7": 221,
+        "8": 110,
+        "9": 49
+      },
+      "feasible": 1580,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "eed9cbcac924157ff9ba4fc861adad7dc17ff5bea9db0093665acfa72598483e",
+      "size": 21,
+      "letters": "AAEEEGGGIIILLLMOORSTT",
+      "by_length": {
+        "2": 21,
+        "3": 106,
+        "4": 314,
+        "5": 343,
+        "6": 275,
+        "7": 208,
+        "8": 116,
+        "9": 63
+      },
+      "feasible": 1446,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "8a7fa9e1d767ceab5c8d89096cdbfb1a297d49299dea84fbaa165b0b1f8f619e",
+      "size": 21,
+      "letters": "ACEEEJMNNNORSTTTVXYYY",
+      "by_length": {
+        "2": 23,
+        "3": 121,
+        "4": 269,
+        "5": 329,
+        "6": 272,
+        "7": 157,
+        "8": 84,
+        "9": 43
+      },
+      "feasible": 1298,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "bc1577a4622afb68b8df6f19e6a3f118dcdf27d700e8d5c48fce93550e3bb5a7",
+      "size": 21,
+      "letters": "ADEEEEFGJLNNOOOORTUYY",
+      "by_length": {
+        "2": 19,
+        "3": 161,
+        "4": 302,
+        "5": 274,
+        "6": 293,
+        "7": 166,
+        "8": 67,
+        "9": 24
+      },
+      "feasible": 1306,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "b86fe6d24653b1f0ca4c0f95c3740b763cccb6251da096cf5d436887e46c3cd6",
+      "size": 21,
+      "letters": "DDEEEEGIIIKNNRRSTUUVX",
+      "by_length": {
+        "2": 12,
+        "3": 79,
+        "4": 200,
+        "5": 267,
+        "6": 333,
+        "7": 289,
+        "8": 206,
+        "9": 89
+      },
+      "feasible": 1475,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "d0379f31b77bbc483f153011ced4a231c8fd03adf9187193bc043cafefbf652e",
+      "size": 21,
+      "letters": "AAABCEEGIINOOORRRTTUZ",
+      "by_length": {
+        "2": 19,
+        "3": 133,
+        "4": 221,
+        "5": 259,
+        "6": 295,
+        "7": 231,
+        "8": 127,
+        "9": 68
+      },
+      "feasible": 1353,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "962ebfb22608fb58d88828f7ddffb2e5dfc10ba9b01ca33b3a33fd593cdee2f2",
+      "size": 21,
+      "letters": "AABCGIINOOPQRRSTUUVYY",
+      "by_length": {
+        "2": 29,
+        "3": 189,
+        "4": 401,
+        "5": 481,
+        "6": 430,
+        "7": 329,
+        "8": 199,
+        "9": 95
+      },
+      "feasible": 2153,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "2e4e09496012d99b36c62b0b158d7acc9e2117f39bb83c593927e38275c1568a",
+      "size": 21,
+      "letters": "EEFFGGHILMNNPRSSTTTYZ",
+      "by_length": {
+        "2": 16,
+        "3": 122,
+        "4": 297,
+        "5": 429,
+        "6": 446,
+        "7": 391,
+        "8": 215,
+        "9": 85
+      },
+      "feasible": 2001,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "17f8c37bb182ff629a8fd861ba4713267c603b9af4e14f7207fcbc5168fcad9d",
+      "size": 21,
+      "letters": "ABDEIIIJKLMOOQRTTUVVY",
+      "by_length": {
+        "2": 27,
+        "3": 173,
+        "4": 420,
+        "5": 423,
+        "6": 350,
+        "7": 221,
+        "8": 100,
+        "9": 30
+      },
+      "feasible": 1744,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "cbec9d0e25f29eaec274be52e07d5b490473f0cfb87cbe90b27a505f41a8e64b",
+      "size": 21,
+      "letters": "AACDEEIIIJLNOPPRRUUVY",
+      "by_length": {
+        "2": 23,
+        "3": 150,
+        "4": 359,
+        "5": 444,
+        "6": 449,
+        "7": 310,
+        "8": 163,
+        "9": 55
+      },
+      "feasible": 1953,
+      "group": "21",
+      "third": "middle"
+    },
+    {
+      "id": "ed9b5a0e2fa9a67f1d4e968c7406845883a71c3aee9fd08e85e39c28f10cfba6",
+      "size": 21,
+      "letters": "AABEFHHIIMNNORSTTTUUX",
+      "by_length": {
+        "2": 36,
+        "3": 187,
+        "4": 474,
+        "5": 601,
+        "6": 547,
+        "7": 441,
+        "8": 249,
+        "9": 139
+      },
+      "feasible": 2674,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "b52bd5553352c33727cb4470fa2e51b3fb9aa4b2d419dd23e1f71db0fd53cf87",
+      "size": 21,
+      "letters": "AADDEEEEGHIIKLPQRSTTZ",
+      "by_length": {
+        "2": 19,
+        "3": 138,
+        "4": 400,
+        "5": 530,
+        "6": 526,
+        "7": 414,
+        "8": 236,
+        "9": 88
+      },
+      "feasible": 2351,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "acc38502f36c699014caad51c9f23375eb1a8adf28f0cf92ae991a5b57d1e733",
+      "size": 21,
+      "letters": "ABDEEIJLNOQRRSTTUUVWY",
+      "by_length": {
+        "2": 31,
+        "3": 256,
+        "4": 782,
+        "5": 1169,
+        "6": 1327,
+        "7": 1144,
+        "8": 790,
+        "9": 336
+      },
+      "feasible": 5835,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "d58d8f593a31f2cfe3d0a3de5216fd262122c6c13f93e976e5e57c0b8318d90a",
+      "size": 21,
+      "letters": "AABBEGIJMOPRRRRSSTTTU",
+      "by_length": {
+        "2": 28,
+        "3": 177,
+        "4": 446,
+        "5": 569,
+        "6": 544,
+        "7": 434,
+        "8": 247,
+        "9": 102
+      },
+      "feasible": 2547,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "ed6a0dce270223b3b9b29cdc98983ce98383a61e390de339fb43a194950a25b7",
+      "size": 21,
+      "letters": "ADDEEILNOOPRRRRSUUVVW",
+      "by_length": {
+        "2": 24,
+        "3": 166,
+        "4": 482,
+        "5": 675,
+        "6": 710,
+        "7": 497,
+        "8": 277,
+        "9": 108
+      },
+      "feasible": 2939,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "ee50dde98486223798ccb527cedc7234844caa8cbe9b857b994788d7580aa9bc",
+      "size": 21,
+      "letters": "ACDEEIJKMMOOOPRRSSTTU",
+      "by_length": {
+        "2": 26,
+        "3": 190,
+        "4": 619,
+        "5": 898,
+        "6": 1077,
+        "7": 1027,
+        "8": 717,
+        "9": 355
+      },
+      "feasible": 4909,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "267a52ebe6c1d73678dc4a8c5ce26db151e64240c62b2bc1be4a084514f73bf9",
+      "size": 21,
+      "letters": "AAAABDDEEFILLMNNRSTUY",
+      "by_length": {
+        "2": 29,
+        "3": 206,
+        "4": 626,
+        "5": 949,
+        "6": 1108,
+        "7": 927,
+        "8": 563,
+        "9": 279
+      },
+      "feasible": 4687,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "c0728446f167e8b9ebe042f4999ebb08a8d50d99f16ddf61e68617d800657d22",
+      "size": 21,
+      "letters": "AAEEEFGHIIKLLMNNOORTW",
+      "by_length": {
+        "2": 29,
+        "3": 196,
+        "4": 516,
+        "5": 413,
+        "6": 525,
+        "7": 494,
+        "8": 294,
+        "9": 166
+      },
+      "feasible": 2633,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "955e8831c59d3224c0c6137e968880245f22f8f6ee31d03c6d962b08742ca0cc",
+      "size": 21,
+      "letters": "AAADEEEFGGHIIILOQRSST",
+      "by_length": {
+        "2": 25,
+        "3": 141,
+        "4": 433,
+        "5": 578,
+        "6": 595,
+        "7": 422,
+        "8": 223,
+        "9": 107
+      },
+      "feasible": 2524,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "d39fdda4ae1c09efb5b53b2e20306136ed7aad83576d7a7b202c7d245bd66c27",
+      "size": 21,
+      "letters": "AACDEGIIKLMNNNOOPRUVY",
+      "by_length": {
+        "2": 32,
+        "3": 233,
+        "4": 628,
+        "5": 749,
+        "6": 861,
+        "7": 699,
+        "8": 430,
+        "9": 228
+      },
+      "feasible": 3860,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "ebde47a4f9f8c533e2078f1509464b55310cce07f76e6b61ded4786508cc58e3",
+      "size": 21,
+      "letters": "AAADEEEHINORRSTTTUUVX",
+      "by_length": {
+        "2": 29,
+        "3": 142,
+        "4": 380,
+        "5": 542,
+        "6": 643,
+        "7": 541,
+        "8": 347,
+        "9": 177
+      },
+      "feasible": 2801,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "9602fe5558921909f2955543b119b87f9311a6ada8ac23784f2654db16218392",
+      "size": 21,
+      "letters": "AABCCDEEIILMNNNQRRSTY",
+      "by_length": {
+        "2": 26,
+        "3": 166,
+        "4": 475,
+        "5": 749,
+        "6": 870,
+        "7": 777,
+        "8": 568,
+        "9": 303
+      },
+      "feasible": 3934,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "9ebb069d6a87ea528c7c4a641526140ee1aaf8695628552057399fb8f84eab2c",
+      "size": 21,
+      "letters": "ACDEEEEFHIKLNRRRSUUUW",
+      "by_length": {
+        "2": 16,
+        "3": 133,
+        "4": 455,
+        "5": 644,
+        "6": 658,
+        "7": 526,
+        "8": 254,
+        "9": 87
+      },
+      "feasible": 2773,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "ff8f8271f81f1fd04fc6dfcdcd6b69d34f90ca73269f9c5c277091452f5921f8",
+      "size": 21,
+      "letters": "AADEEEFGHMNOOPRRSTWXZ",
+      "by_length": {
+        "2": 30,
+        "3": 240,
+        "4": 652,
+        "5": 831,
+        "6": 825,
+        "7": 696,
+        "8": 423,
+        "9": 232
+      },
+      "feasible": 3929,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "2b95dbd1668de874fa38ad4426e05d99d6c49de23208b93d805cbfe2b9f9c655",
+      "size": 21,
+      "letters": "ACDEFGHIIIKNOOPSSTUWZ",
+      "by_length": {
+        "2": 32,
+        "3": 268,
+        "4": 783,
+        "5": 950,
+        "6": 877,
+        "7": 706,
+        "8": 452,
+        "9": 188
+      },
+      "feasible": 4256,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "f66fd43d055573fa76d6294816d7e3d3638098c506df1de1756166d8e859c15c",
+      "size": 21,
+      "letters": "AADDEEEEGIKNORSTUXYYZ",
+      "by_length": {
+        "2": 31,
+        "3": 188,
+        "4": 490,
+        "5": 657,
+        "6": 627,
+        "7": 442,
+        "8": 239,
+        "9": 90
+      },
+      "feasible": 2764,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "da3b2caa64933d89a9e2c692e906c92a19537b3fbdc517e02379964db41ce771",
+      "size": 21,
+      "letters": "AACEEIMNOORSSSTUVVWXY",
+      "by_length": {
+        "2": 34,
+        "3": 207,
+        "4": 535,
+        "5": 764,
+        "6": 788,
+        "7": 616,
+        "8": 430,
+        "9": 241
+      },
+      "feasible": 3615,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "c1726358e9ed084438a21ad78984f75bf8d3870a00aea2c74135c1355951c900",
+      "size": 21,
+      "letters": "ADEEEGGLLNNOPRRSSTVXZ",
+      "by_length": {
+        "2": 22,
+        "3": 160,
+        "4": 460,
+        "5": 660,
+        "6": 740,
+        "7": 603,
+        "8": 377,
+        "9": 195
+      },
+      "feasible": 3217,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "34e67b0cd887fab2159cb94ee11ff8eeb1bd8d106c4a4636dbb4b71b6511d874",
+      "size": 21,
+      "letters": "AAADDEEGIILNNOORSTUVV",
+      "by_length": {
+        "2": 26,
+        "3": 174,
+        "4": 565,
+        "5": 834,
+        "6": 1087,
+        "7": 1013,
+        "8": 706,
+        "9": 421
+      },
+      "feasible": 4826,
+      "group": "21",
+      "third": "high"
+    },
+    {
+      "id": "29bf5860e0fb7e0ab255b794af15755a2cf62e7c075a8b0a0fdee5fb02ee59fd",
+      "size": 21,
+      "letters": "ADEEEEFIIIILNNQRSSTUU",
+      "by_length": {
+        "2": 18,
+        "3": 106,
+        "4": 322,
+        "5": 467,
+        "6": 561,
+        "7": 456,
+        "8": 295,
+        "9": 153
+      },
+      "feasible": 2378,
+      "group": "21",
+      "third": "high"
+    }
+  ]
+}

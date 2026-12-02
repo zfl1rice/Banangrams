@@ -1,0 +1,1469 @@
+{
+  "sources": {
+    "build\\stage2a\\data-final\\racks.jsonl": {
+      "distinct": 32,
+      "sha256": "bd0940dee50382213dff53973293fabe38d406e2337435f8d3a000633ac75553"
+    },
+    "build\\stage2a\\data-smoke\\racks.jsonl": {
+      "distinct": 32,
+      "sha256": "ae2f71aee9dde0d3edadef979cf488e5bf7b7cf1907b2e2ef0c6bb70e7c3dbcc"
+    },
+    "build\\stage2a-joint-capacity\\experiment\\snapshot\\workspace\\build\\stage2a-single\\data\\racks.jsonl": {
+      "distinct": 5500,
+      "sha256": "9fd689e17e51fb8efafb189a599f78809609e4e5ba3355f6bed4133ee3c07ebb"
+    },
+    "build\\stage2a-pilot\\data\\racks.jsonl": {
+      "distinct": 160,
+      "sha256": "60558314bb381f3579e54de2f18d43c2680e355dfd39a08a05eb708e43a9f6b9"
+    },
+    "build\\stage2a-rack-variety\\experiment\\additional-racks.jsonl": {
+      "distinct": 15000,
+      "sha256": "8db35dcad42c7a94e27f098220e91239160a4876b51a6e86de923830b49fb89a"
+    },
+    "build\\stage2a-single\\data\\racks.jsonl": {
+      "distinct": 5500,
+      "sha256": "9fd689e17e51fb8efafb189a599f78809609e4e5ba3355f6bed4133ee3c07ebb"
+    },
+    "build\\stage2a-rack-coverage-2-9\\audit\\rack-answer-counts.csv.gz": {
+      "distinct": 19979,
+      "sha256": "d4319f95f1c389fe43f3fd8271d13a5f0370aec697a0eaab68477ddd7324bd22"
+    },
+    "build\\stage2a-supervised-bootstrap\\experiment\\train-tasks.json": {
+      "covered_by_rack_files": true,
+      "sha256": "693595ebf1f8224aebcbc6c8524bd8e2452c1b72596e57a0575bc37326d52a13"
+    },
+    "build\\stage2a-supervised-bootstrap\\experiment\\monitor-tasks.json": {
+      "covered_by_rack_files": true,
+      "sha256": "c36a3b2c722b7555f8a5d5ecd06e1fe3949ccc9df8851479d35a13b16450b95c"
+    },
+    "build\\stage2a-supervised-bootstrap\\experiment\\validation-tasks.json": {
+      "covered_by_rack_files": true,
+      "sha256": "41b14de4329af7b8c180c248d72e90e8ecc54c22ffe8b7007bac94ef7323e595"
+    },
+    "build\\evaluation-stage1\\episodes.jsonl": {
+      "distinct": 15,
+      "sha256": "53e9f09dfd391e94526e156e889754200142957d63ca31b09b94985719c9d263"
+    },
+    "build\\stage2a\\eval-test-sampled\\episodes.jsonl": {
+      "distinct": 23,
+      "sha256": "5c1897146052ee8c7e97adb6470e8b91d8c021b05ce6c739c45f2ebaf40f15bc"
+    },
+    "build\\stage2a\\eval-validation\\episodes.jsonl": {
+      "distinct": 9,
+      "sha256": "cf1ad3f17685e93493b86ff37893a730c57971be3e5e78a223eba43c89742759"
+    },
+    "build\\stage2a-decoder\\experiment\\gru-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "29eb091439344ee13de251970ff6c3a11b7d5570a1fa80f7b2915c5781704bed"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4657,
+      "sha256": "c99b33f9ede595f6d4c79d0cba017787e5b0ce2b2da02061dc753216453dc2bf"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9588b629f7eacc2da954977d8680636b70d10d961d59f2cca06a0dd7fcf383fb"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4c37f7df52ace3461776f86658f12bf263fbc6b22d577b58ddae54bf02a0ae87"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "facdc66d6e9977fdba89b44dde8fd86bf932a8c9db79abdd393c9644d19628ce"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d9000d7832a6d498ac52af7d3ccf6c4cf7217697c38a2d6fee1ede9ad9f43c8e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "091589873b1831c00c936a66660ab631dad7699d3d04acc1e2a595e8be7a3932"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "0e08796794dcc8467e3e980f3dbc176d2b686dfe2095aa82d11dbbe06704f934"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5874641b1e860d82d362da4463ac1645451ef2231e8ef5d6bd7f9e1c523dd0a3"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6c941be20fc98c0966ff9e00c66d5ef7bf6227ea7a27145394286b9a44e48b04"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "41dd342002f41ba99c42eee973706fe1d3a319b655c7254fb3ec91b8138bcf27"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6b56abdff9995ccb4f9b7e965a906bde15554bc73287d66d9ee6fb862b3dc507"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "51c670562f384d4f73c582162c9981c53a0686bcda160e74db762a293ab9a20d"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "cafd1bb484bc2b04e416db4b466a9f8376c60bf126138e100c983fd0b9f20d60"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3e3bb0b5e9c483470b6474ff89de63188347c424a56a3ef598248764a3339979"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a7fc58976bef12a25053140f9d3636dd2600df9c9ade51921127567e1325a274"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "638f67f06d2cbf19ac2407955ac373026638b9eb19e73394122efeb31cc5cd87"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bc6dc19b53b2170d77f80d565a9a5acf867d48e71285d36b300c34bff6bc8768"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7e0220b8c7c55e4221a938075604a38381743c5ea5b3037a5ac166770e82d519"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "8c7679eaec7923be2d80108d55efa2953536648aec070022125d55074c9c7d00"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "97360050297bc4a229c0d7ba0161e121f0f20d7d0ea40cbeede8ae8e621f90d7"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7ef2b116083632188c79f72c4c53a34c3512b8d5ee3272d7280c2ba9c1c34550"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4646,
+      "sha256": "bc2f30d213d58d68a4477144a7d12a261cd61e1081e5abeb14ba10fec4120abe"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4634,
+      "sha256": "d0fe147b41beb6258a091e7c28f3d76895e9a8f5ec52e98ef1911b62038bbbe9"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3a35aa4efaa61792df9684aefbe990e5a57e6054a811ee28afb64dc873f6807c"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1cc2737f116f2261ec824bdcad508c62f02757885c9fdc7432bea3e63858a04d"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "643507c8fbb1664cff92e7a180fda4bf399a3513c48718d6d0fe56aedf30de74"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "815a1a4dfa18086c73ba838ad0ef8d39d5a739b939297c35d5ac3aeac649956f"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "280b4893fc569d32608d779417c74c63ca6636e7bd3c82a9cf3a4867e370bebf"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e9af4026f6aae74a4b91756ff2d3c089329ae1bd7456476a0ae5c568d7988012"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e67bed03818a1cfadf204a2f55fb3e3d4648bdc13d5db7f222e1c200f1186cfb"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1354de67098daa43b427a46a34071b03f315c5f37f505d51b46dcd8bea1fc581"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a3b8445551f7b06872a96cf94c59c15af27c5c2d41a3b5dff42605e2cc78662b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "badd6f0cff7fc4597c786d1bc8aa789872cf9b9b631d884c11febac410066147"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "826adbf0f104910d618655ea20aba8c87413aa652f387b082e0b401579de58dd"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9733ce028b610e8f79f129a9c706ce97347aa5c2ccfb4f439e9d9160c3f5e621"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "33d600ed138c338c7399fc33366fe6e20c59d213c45f61d703ae0464b7fa0016"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bd95a01880100727c64721c18027dad9be6944e31ba4bf86c0dde86fac8eb453"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d33858c14a74aa7378e0d4309baf9f7a8b620cde2b35b4742c6cfd6e7fd0d3fa"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ceab593db4e06b162cd51c7504217a16efdb5b7c7436872db129dff370d742dc"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6970b2534e54cff9e71bf3ec6a27f8d99e4d43d7d9fce621e879ed08d2fe4511"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f31edd79fd3716701d0225e71475206935b45e4d40ed7e017c69c7431f615742"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a082b57731800d476f0e79ddd4bf91ab7e324b9cdfab0fc711ca096de1ed11c7"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "582524fa6bf5594462992ffa1649b0ab6a7021bee767ddc056a8b03a8ac59fff"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-11\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4644,
+      "sha256": "a6ac28a26b35b6d0797107b98a005bb100d9ca14f723388df86551610f20bc43"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4639,
+      "sha256": "557c4e8a17c28b883a446f473b90bbb70dbb7604dd2a24d31f2c0229f7304e6e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "afeb8b4ddc25af20b4fc366d08c559dbee18d75ea765c132975e786483039264"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7a4e0684b55d8566d25cef3e46e9963c806bac691b58cafb6f715f0572e8a979"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3570bc249d173cf2a6b4a9e0fb290b9fec1b23ff8a27e28b6eb591a425d485dc"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "029187bbef797002f0842d50cfa9c46331b5533a38fbd9c919bc2c04204d9159"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3a55a5d1d85a06d5c4c9168acabf31a7a20edf7f7387e98dad2a178f96884ced"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9e84c691fb15c096f7250988dbfa8b03068d4aa0cc2af2e6df8c2a22e3d8ac57"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "58f0c4a7ae038442db165a86656478cd2e9b2e6388a72c9cc4226930637eadac"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7273cbd1a911484839df4ab9124eb453adcec91325e621ddb7aba88ddf8552ba"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3502ad894e99a56cbc408ddd67fe18d067cf7e8c3d02ad350508e01e44c43da5"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "8942f95d5bd85b612197eca7793f466bd1ac6ef817971c2a7b5cbfb3bff34ef4"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c53749d785b78095567eff4867a8afb30a603669abe5b4e7c36d92359dc37641"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d4976912fc913be849860baf912f7fa95ca294c275b2718c94637afcf0a9cdaa"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6a3edbdc71a9188b2d27f3773c056d16f446c01698970a7cea06da3a26c9e6d2"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "35cfe43e156824c9672acf27049c6dd4895ac032ea848fbc7c4c5315fcb86f7e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e6fec72f99b803d70a487db02380f6dea148b5a29e73337eeeda7965acef399b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dd58e84a977b9061a85143d5835fbc89b3ed5d1a1c16e12a77be2d6f0eb228fd"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "cb774f3201c851dffd40ebf087550038fa5c30952d47a002eba0cfb79c7cd47e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d2d7951460adc4f3dbc5028a0132c133574542aa20c1983bf24c3f7ff5ea6595"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d9b23414780934f1fa0183b19bd63df7b17ab5af5b0f09e8198eeddc8b1c3300"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4815939ba097a6f657eb0da45515410cc2597fab224649c95e96307d998bd097"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4648,
+      "sha256": "20b8a9eb39bdb4926a2f326c513549b2e2d28d6b902730877ddcfd2f8219363f"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4656,
+      "sha256": "82de0c9b2063225ed8ef9c9ffaccaf0acb3518cb7398c3dd2064516b96d37fb7"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3b1af9df1216b7aa58ba3d92fbcceef3c44850170d2f287ab699884b405dbfd4"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e0ac9764a1b96061fab6d02dcaa4f7dea8721d39f72b732a7aa645b4d7fbeb66"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7667397080c1567db7bb55b144dda93dbc2e6df9a8121fb52c2de0626b8ca718"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a38e031ac317d912cd9c4d57e3cfbaccf39258def527c46b2928bb82c3010e91"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "36eaa503d17a31861f91da891420642df9e91319a366c0d8c2667c2f8abe6479"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7e8c309bcaf3560712ba241fcf6274231d409f2d873cb60353074ad8834f0caf"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "0c33d7fb3d05e2423cb1d2325318428bb82f5a270f7ee1b069700d3d4890094e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ab38d0241b7125f1ec2767bf601b2921a9c2fe57ee8fc291231fa37332d08294"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "64372fdf9b1dd116dde7ccb0d096bdb68746d2552b41fdd8d06b1f3ce0d7a937"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e12484ca1c6b4f5d43b88f0323dd1859ea889f2370d54a861d016fc585c371f1"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bde68e4ad4e924f7596f1733fc70bf46121d503a2deba12f2390893dafeb8c4b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ac58a255817371d5db616af48c5c574e609e266647a9f3b224b08724b5f92060"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9337e7445f3c3b694f54c2b3eac649e30997b6f9ea1cd17b26158eb4cad9f606"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "40d677bbe122a252bc358f00b0bca07776be6c8020d4ac63d63a0d6d9479600c"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a58074f87898e5ad64b5dc9a13fb98759d715d787e037b2bb9a12ac5db13adbe"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "285c297390c672c610c85ba237d40b4b9121d68125962b4196c164a0f9ae6684"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c74f5342125e24ddd43b44448cbdc6f6272494dac4ed8dd11382f3f10682be53"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f76e18d9fe612495a97144f90aaa86b1b1f9c03683faaacb21675e87e999a3b0"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7b6bdd8a64365fd7e1f6536c8d27929269186673267e96ee13448e018337da07"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "b876c7e55afbe21905cc71f4d151fc295e04e36c5ac58c0b98c1acf2046c1cbb"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-22\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4637,
+      "sha256": "7dd559626f3c2b6978f4d81add79bc91318a15957a6d6f010aee4c3e50d0310b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4651,
+      "sha256": "05a1fd18199984d7b4ea913d50d5f2d96534cd91780f424d0b5999a25e195943"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3213d750cedf83a41ad3a137e8c82ce6d4b58754e12512aa2bc1dd0cbe9a0a9d"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "be4bc353067f75bf4332d2924063417ce9ec90f8a266e70707381f281b2fa275"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "861754812bae4c233786bbd687fd03d856bb3fa831b9c6016fe8b37c933e5f79"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7be0a1309730272a84416393614f52cc5f86907097371ce8cd59e32e512746ca"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a0b91983b2f3be13b6b75a0ee9890321d62ec6ef94412fe708635c7a4fdb2ab9"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "07deba5fab8b86d3b802ee5a569074a9ed6640fe22bdc2d10353f4fe071c3476"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "be565888b20eae37a7f4b0e379fa2e680ecfb39b727c467cd73fcc6d4c5217c3"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "fd930ec35c299a85ef2bb401530dc6dc75908d74dacbb56cd656c52cd4739eb5"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f730af229fc1b4a8683c9666f714c071d58025de633cfe44112356c9b7b6ff47"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "eacc092fd1c97634c8105a08977b581b7dcc94d4f24896c70344f61db45efe3b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4a4fb601346be9fa9d6bf3d7b4a69c5cf487a204233815f9237394aaf420b279"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "18954b3a8ecaa6e73fa975291b944538c8cc2af637986d193e608f820715da84"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "06f958a564785d13eff2761b31fe6b8676b55bae13d5d8004c55abfdb47a2abd"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5e451136b66b5fc9085b2cdc936fd73ae39f612e6e7bdc51b849f705f18628ca"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "154fc80c08bf766b40b3a19d8113d890edb2669006453a5f1e5b13aecf54267b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2e15ba03af681c85e04b385de5876216514617ab5832c8a002ed725d84931f41"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e5488b038635e39497f01811ab3f8bf02c26c2555088f8d20aa4c41f0cf8dfa4"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1bd8249b11e0d2907460f95c7fe767fad87a1df3cc15c3f3530e4707bca0c0ae"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "cc5638347ac4b527dadd54bc8d86db9f4046e95c9013c026eb6e3313a864c5f3"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7f16a5a0243a684ba1edf2b10c0b9efe8cd19fc4e3d9ec74073c192c60ad063e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4643,
+      "sha256": "591b9120b844da0fc1f4fe6e45ad1faae38fb5d0c834004d7dc87c57ae0ee1fa"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4650,
+      "sha256": "ddaf02f09600d9446bf6e5cbc9fd795171f5749ba24d35c2b3503f9840305944"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2f1469b484abdfb224a52e2eed22670eb58bea0a9afae22754e1626cde06a1bd"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c6a4c070078a08a947b74e72b34e7fe40f0512c381ac26e2bd6f838f5820c93c"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "473317985766a980527e11931a177f375ad6446fa2ccdeed1224dee1b91eb73e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "81092389ca05e1ba4125167b80d94f84d9d8de0e2687e0b7cd3a23755c3c1ff7"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "048e0911fbcbd02239e4c0bb2ce88960b873b45b540c45ac24ce0ef71d66d398"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "edd20de3d07980a2e56c9b05de0f15c3f54bd5807cd2d3e9b7aa71b2578f1fa8"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dbfc8c400eace8841c7c152fb36845c04b2fef832813c35198490d5fe18d4379"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "58608d1ae18f11b8d1ca3e1dfcd25135b411f0ccdb7b0132461c1555cb82289f"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "67ae186b59023fc4c86b44a359a2182bda8fd459b4d81039d20ec036fb261050"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "82f70d6bf05a1d00f696bbb2664270a8562606f8239fb3ffea4ad060694822ce"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c0d1f6faaff64ddf6c3a30c53fb9ee45bec620a32196881303b55c5a4b6187e3"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f3a17fee7411a292fb6d7d788d44beacb27e739293cdd54393745bd039e5fb4b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4d9f4e0ca5f1d333d0c2de107384fd05f5b9168c3d804b06196c9eb95fc3b27e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "aecf2365065940e9ffc531907e9d686cf4031287986704edbae48bae6611e16b"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "431f5a70fbd978751ac447394c96d52a0d879d87cc7b5c460cd32ca78a0f89f5"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c639af344370dc2a7ddf4a1cc6231979dd46f9834f500d29b4ac6f9aa8afb70a"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7241a20cff6d47883beb38c5e641b0f78ed290e285a8bc0119889e3100a3b82d"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c40dc9c09f0e4f7a4cc5a578761147a2ee09c58762925c623eda429a07b26dc0"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f078694dc1dd03402f1f72f9e17ada79e8e26caa77bbbef2a0738131a43e5ae1"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1c2304fb95a91c9a5928cf83a9baaba7ed7b834bf941a2ada35c4e3ec063966e"
+    },
+    "build\\stage2a-decoder\\experiment\\runs\\seed-33\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4639,
+      "sha256": "bd84771a9d2ccee98aa441098c7d38d600c35d4fcd20a115a37c3060d6fbf69b"
+    },
+    "build\\stage2a-decoder\\experiment\\transformer-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "a41e79d2c06796fb3a220366cfa6289e025e6b3c35ed722c278325e8ddc30203"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\gru-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "29eb091439344ee13de251970ff6c3a11b7d5570a1fa80f7b2915c5781704bed"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4647,
+      "sha256": "d5fa50584eaf62a4293010fa34ec646ee99f0ced5f9f0dbca0bb9d31a2478814"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "434919841ff674b29e389753da12c31596bf2d91db7954efb1b98d83f5a0d873"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5ada0b8bc0ad7eca1b0fe6b038d328cde0b7d01406fe0abf42e1a76f10a1ab4d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "64324a023beff8de17ff529e0b882b6ca572bc65ab01c650aa359c7e353f756c"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a2b232b4c1c1eb026780c54071827c8545a175951d3864e8f962cdade5c692cb"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "325e9fda75b32bf3f513a28962705a6e431c8ea5ecaee9d08b3f81f37eecc05a"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "566b5b74c1792ef75d75e6c89a929e944b518bee78e5ec08da5b57811adc0632"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4659,
+      "sha256": "23e9baf168099f5cc67cabb68d0d435ef1bb2b795fe8134644d9dd6cce06b34e"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4650,
+      "sha256": "e4bf0bad7ccea7635b39f2244427cfc736a67585f622d9c1841f17f3884e801d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "935ae6c2db5d803f4b0e6eeed928021f833950de50b0822a7b11c96e0e831e2f"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "36b52061045c450111583c33acd93c24bf9ff4eaec00396bbe6de1d3b8b3839d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5dd465a6dc51d763206313626c109a0527be75d111f54be09530bdc07ed8e71b"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1193e96096c54caae7a07e7114d0a5a206b71d97ab7ce4aa8ef7284a422f3e24"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2bdec9f3d44b880943dc1e73731001df2669cad5ab7840b3d949b71d99a5f7d9"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "af58af227ef4c79cff1846d430e9da5cd9691011929ae8ffa2c26f3fd89c8d39"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-11\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4650,
+      "sha256": "e4bf0bad7ccea7635b39f2244427cfc736a67585f622d9c1841f17f3884e801d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4646,
+      "sha256": "7e474af30770d2686960ab81fdf43f319f1231cd8a780b27405c4d6b53ae60b0"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5a16dc37b850a7c573b939dac4752b7b97adf900cb0b553affb3b6506214c596"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "17e0fa82baf0e0d1a1af2fa8eb0624a3ca51a9d3e41cea8cd16b77bdd4a6c3c9"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "39e83643509efe5d8592b85a32b759ae4158087e47fde8375f7a3deaf947c074"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e0b48f0cabd24502239fdf607587270979c8f9cab2afd2b252a9fe4cd39b8a7e"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2969883e4676ea159f5d47a4af77e6af9c2436fc02571588b70f5f264ebee272"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9c57a51a7e62e316be52236e11c9ed872223b3c8b976af592251fdd022562009"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4646,
+      "sha256": "7e474af30770d2686960ab81fdf43f319f1231cd8a780b27405c4d6b53ae60b0"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "6e75e85088ba935ff48851302069f90e1657f1955253ab8e392c6b852cc6ac4b"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1486b02613d3124d1ab4ce15c4cf1cad343944d649d7f871bc2a08d891de3888"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ec031273b9ad248a7270c817b242f6b9244f6cff687cc08a88d88be292dc05ac"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "341cfeea8c2772e1b78ba36d0843408abbb3d35b90234b4220d5e13e57017365"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "76ab60eeab059ef168483a900ae977901aa3b2ecbaa1edd73eff4d902d172b99"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "54a3a030e5c777e928e6e092e5b50c8315e34e5858cb884fa52a4bdb0206d80d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "20692c5ba8a8af90b29c5cfe26036df47bd34e16187e7e1dddb37dd4f22f1bd0"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-22\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "6e75e85088ba935ff48851302069f90e1657f1955253ab8e392c6b852cc6ac4b"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4644,
+      "sha256": "8978c5f2d5715d71f46228112ba46cdb951b49fe622f5989e477827e3527e88d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "59ddd8c0b88359825a28154a1a08a5e1be381c1afc0f3eb27b04923739fbd53f"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "35e2eaac5c737924cc3b0ac9dc1fe70f7293ca05c60b4df0d3067863bf10227d"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2ef4a6a693ff34a232f6d217c943fd5b94285b0854ed6af021c5b7b149b5a271"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f5e3395eeff4cdfdbe6aa99e935c264e2cdcdcb176c69f70e167152ac1320978"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "437550f5614885cc2e1868329d655c76a269238efda51245ca5df7cea9968b31"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f3023041253066e9884173dea1588a9702d42c29631b27575344762b9075930c"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\gru\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4643,
+      "sha256": "591b9120b844da0fc1f4fe6e45ad1faae38fb5d0c834004d7dc87c57ae0ee1fa"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4656,
+      "sha256": "d62c60562176df10c050196390b4e7e6edebe3c14d4b5669bda533066aada571"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6e69040b6c37ec26f68c4808cb70f7e7ac6ab4b3c303c78669b8787e61032ea7"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9f1067ac9499387405184aae97da8153f1a59a26796a3151e47040c43c134560"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "22ff4e16406c1a2fab1f33817ac7f517eab46b99816ea46a7a56dadbd76509f1"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1b111b3c40074a1103c00922169a76752349f66ac25e4ec63596acc61acf38bf"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d359543afc2b51bbd434ddd8a08f3d8fd32b421fb678e5bbd86730476e8b8e4c"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7ee4dfb752cc213ea9e6d3761c82d595d73e3734ef5d9a9649f5ebc35a84531a"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\runs\\seed-33\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4646,
+      "sha256": "4aa820965f813b47106080c23990010d9dd944e965c9fe61b9ea4f845171b455"
+    },
+    "build\\stage2a-decoder-decay\\experiment\\transformer-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "a41e79d2c06796fb3a220366cfa6289e025e6b3c35ed722c278325e8ddc30203"
+    },
+    "build\\stage2a-length\\run\\initial-evaluation\\episodes.jsonl": {
+      "distinct": 4658,
+      "sha256": "a4043faa9d4128013a1617f10944f603094962fc80f81d31b04f1f92a5a487b2"
+    },
+    "build\\stage2a-length\\run\\minimum-loss-evaluation\\episodes.jsonl": {
+      "distinct": 4631,
+      "sha256": "8ad319de3d78e6efde531bcbf011fb069f92a8dbb86a6fd560b550b8c4a7945e"
+    },
+    "build\\stage2a-length\\run\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "0ffd549d3ffeee9a4a97a3331d6a16e8cb899478096e6b47b08e02c8e2e2461c"
+    },
+    "build\\stage2a-length\\run\\monitor-1080\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e27d0dc6b6d6becaf39c7a7bbb26c12870096c1a9c9d87b147898ddeec5b8625"
+    },
+    "build\\stage2a-length\\run\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ac2a37bfbf87f7ab888ad62477461d280ce8b05b5c2a5d4e012440843aef8ee5"
+    },
+    "build\\stage2a-length\\run\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "25a30f5f579e8d1acd8de3ba513a45c87df9b5bfde9426fd9a8c5805289e1e1d"
+    },
+    "build\\stage2a-length\\run\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9347c2bf7dba64a64fe51b98b66b0a557f1e471ecbbe0ca3b2e1e17a7e7f4329"
+    },
+    "build\\stage2a-length\\run\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "80e5eb37dbf1b1db5c5fb354d1143aeffb407f329c095ccee18670aa6bac06cb"
+    },
+    "build\\stage2a-length\\run\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "aa853aa397635358eff2ed8ca704c56b438b1a363e2095b5a189405424945770"
+    },
+    "build\\stage2a-length\\run\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4ecfe2d0a1abc49a8e2c558e0b8ebbfd6946a2dff3d8eb00a084882b06a5d3d2"
+    },
+    "build\\stage2a-length\\run\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4238d25bb8c4e3800c75bb86731dbe85370e041633e4ee7c68d94964e3e66b27"
+    },
+    "build\\stage2a-length\\run\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "b344205bc5c136aeb8f074f94508ea2729e8c53ed4f91a6477d0901f0bf4ca83"
+    },
+    "build\\stage2a-length\\run\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "347efa320b4732761eb22eb2a811550a56270495f33dd35c709613f9b20e1745"
+    },
+    "build\\stage2a-length\\run\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6818bf40bd2700c51fd6aedd10ebaef4ec37bc13a24e3e372ad8dbe47798b36c"
+    },
+    "build\\stage2a-length\\run\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "14905703ba4568611edbc9cc0ed99d8baa83f52f848b5ccf91ece46eae2bb884"
+    },
+    "build\\stage2a-length\\run\\monitor-540\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "aa32aa1c591f5129ac9facfc8538e3ff5573c8a06d09116fe3ca80213ea50b42"
+    },
+    "build\\stage2a-length\\run\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bfc65c02f6ba7464dbe6abce070d997d214647223b9b4cab669b98a866958966"
+    },
+    "build\\stage2a-length\\run\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9d51ff3be803dd14bb28f997090811853fbee7261ac4c8a2d99a1b1a16ef1976"
+    },
+    "build\\stage2a-length\\run\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "0d6c5e8108804c928d993a8594e342aca572f51028a093943c8a95e6b881b76e"
+    },
+    "build\\stage2a-length\\run\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "35564906a87e2f28760c0b51cfc6545b9447f2db999312fcf750fc76cce9c1d1"
+    },
+    "build\\stage2a-length\\run\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "23895dd3a1883f5d2552b613597da59577fb0b49cdc9cff406d2b57704a4484b"
+    },
+    "build\\stage2a-length\\run\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6a83bc058a3f10e8c8ecd5596a943ae25e923a3ca2cbf3428c59bd95db892534"
+    },
+    "build\\stage2a-length\\run\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4636,
+      "sha256": "3835e1d1ed449f3fb10c92ffae60d01752d57bac68d109cc42428ad98e4da3b3"
+    },
+    "build\\stage2a-pilot\\run\\initial-evaluation\\episodes.jsonl": {
+      "distinct": 302,
+      "sha256": "7853bf3b5582959f6c71ff765729e58f164d0d390b5e8521b26b42a641b01bc1"
+    },
+    "build\\stage2a-pilot\\run-final\\initial-evaluation\\episodes.jsonl": {
+      "distinct": 302,
+      "sha256": "7853bf3b5582959f6c71ff765729e58f164d0d390b5e8521b26b42a641b01bc1"
+    },
+    "build\\stage2a-pilot\\run-final\\latest-evaluation\\episodes.jsonl": {
+      "distinct": 320,
+      "sha256": "784a270c706658521a640634b402964b40870846d9a9f652d527845fd24a070a"
+    },
+    "build\\stage2a-pilot\\run-final\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 330,
+      "sha256": "c72d8b4444d1ff1b4ca9c5c559350374744e4afeb057db4082d1e98f5bb9a67e"
+    },
+    "build\\stage2a-pilot\\run-resumed\\initial-evaluation\\episodes.jsonl": {
+      "distinct": 302,
+      "sha256": "7853bf3b5582959f6c71ff765729e58f164d0d390b5e8521b26b42a641b01bc1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\rack_transformer-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "bd79fdd3cb4a99404570e5b2aaa4709b6a5487cf5cf4f7d9e66b3efd19fe2c04"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4636,
+      "sha256": "b6bc83a15a612347e3d82e377ba19e269a569ab5b15a5ab5c229a6ddf27dc7fc"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "60f1419ea128dae137c39cfd5b0ccf5ecb8fbd8f5fe5aae2af5d9c05a5b954e0"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e6294d4a20573cb581c9cfd28ef40d0c63bd8f0b85d16f3d0c480b012cb05495"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2baf618c618c26c8ad6bc458a166a1e7dbf7379c8f029df7f9e12797c5160cb1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1831af1e326372803a37a43eba7ebadffc24635d35a4c1c37107b11e32c25d2f"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bad12e0ef6b76639ae0b9f5c588dbbe44b6830f8c1fa27617f67d789a1bffedd"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dd4d828c4d9c5dcd412cbfb0c24117180fe9e29ed6ed26ebf7e045fc03981c37"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a600d748d559cba2e056ee34704ae379380e5abce5151d0e2bb78f1de3798c0a"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9734b1c8a0c58c7b2e0d8a8d0d9f49702b5d03d30f5dbb5161ec78c72a8efb1e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c09b2f2a18307029c2f2e2752c6ff216c441133ebb4b96efd03c68cb231a9e6f"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "396fe094b9b8fbf2f56a7f66926bb623e4bd7544b3cadbef06960b54a65db147"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ed6eb57b0c0816bbd19872429dc42a06d188b75530f44f9967209aba08f94041"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5b73ae029caaf688df4984f47c2f9a4139164852bc6305831339190b310f0519"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "843b6a0ffb0ca2d2b0eb57baed821b84a98e7b1ae23a54714b0c91d73f36d474"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f61875846c42054ced22ac773bdcc24d49d534bf3532f80e1dba8f191ff6e9c0"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dff56fc338f06e1fea6b3868599c9f7fab473f15d3f6223ed02ea36bbc1f6328"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "01e02dadd3f0aca62045f8d54ec31a27182355aad4d93b09438a0bbae5118268"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a232d43a6460b5b9e346201d3be3fb56dc590a0fb0bec907ffb9c7f5abd98ae6"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2e450a86733b315d5bad4121f5149c255be5fefb7510d68ed3d5e431b45ca6d3"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "86bbcb281647c3f865fb2b518143702c817239104abea245510cd754b60e7427"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a69bb18c1e32630a2265973575fc70fcf9887603a99e5db5d05f385db6a7c11d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\rack_transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4642,
+      "sha256": "57148b75e4cf56c1b6038551432d3c2f399ad3a72db39345182b7698d4a540c3"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4650,
+      "sha256": "e4bf0bad7ccea7635b39f2244427cfc736a67585f622d9c1841f17f3884e801d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3a35aa4efaa61792df9684aefbe990e5a57e6054a811ee28afb64dc873f6807c"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1cc2737f116f2261ec824bdcad508c62f02757885c9fdc7432bea3e63858a04d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "935ae6c2db5d803f4b0e6eeed928021f833950de50b0822a7b11c96e0e831e2f"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "36b52061045c450111583c33acd93c24bf9ff4eaec00396bbe6de1d3b8b3839d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5dd465a6dc51d763206313626c109a0527be75d111f54be09530bdc07ed8e71b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1193e96096c54caae7a07e7114d0a5a206b71d97ab7ce4aa8ef7284a422f3e24"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2bdec9f3d44b880943dc1e73731001df2669cad5ab7840b3d949b71d99a5f7d9"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "af58af227ef4c79cff1846d430e9da5cd9691011929ae8ffa2c26f3fd89c8d39"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a3b8445551f7b06872a96cf94c59c15af27c5c2d41a3b5dff42605e2cc78662b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "badd6f0cff7fc4597c786d1bc8aa789872cf9b9b631d884c11febac410066147"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "826adbf0f104910d618655ea20aba8c87413aa652f387b082e0b401579de58dd"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9733ce028b610e8f79f129a9c706ce97347aa5c2ccfb4f439e9d9160c3f5e621"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "33d600ed138c338c7399fc33366fe6e20c59d213c45f61d703ae0464b7fa0016"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bd95a01880100727c64721c18027dad9be6944e31ba4bf86c0dde86fac8eb453"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d33858c14a74aa7378e0d4309baf9f7a8b620cde2b35b4742c6cfd6e7fd0d3fa"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ceab593db4e06b162cd51c7504217a16efdb5b7c7436872db129dff370d742dc"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6970b2534e54cff9e71bf3ec6a27f8d99e4d43d7d9fce621e879ed08d2fe4511"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f31edd79fd3716701d0225e71475206935b45e4d40ed7e017c69c7431f615742"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a082b57731800d476f0e79ddd4bf91ab7e324b9cdfab0fc711ca096de1ed11c7"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "582524fa6bf5594462992ffa1649b0ab6a7021bee767ddc056a8b03a8ac59fff"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-11\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4650,
+      "sha256": "e4bf0bad7ccea7635b39f2244427cfc736a67585f622d9c1841f17f3884e801d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "41d921ab01fdca1503400e0e65b754b178f39e6fd06db1b9cc161fec87779b9b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2f6b3786d220aff95e6a2b26a05295a1d7edda7a5e33b0ed084139ea9362c980"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d1719885f03dd9d358536c52bfbb61c1bec6ebd419d92f1dc71d2e328ec4b129"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ca9d80d38f02a2cbca53015ba2e70591cc160b9054dc847e6233486114012d60"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "699af2bc91694f7c2486f8f34d6a818f2ddf8f6f2a1c752b0033a59156e9d10b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d61b6e0cb1a47ad392b84031bdbc2eae4359a3f00eab368cce1bc5e28327414a"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4d0c3a985ed81913a1d7642e0ab60e2c7b877d34b5284d2b269c2e7ef83b8fe2"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9068a83ad568a67fdfa3b00a82c0ab9bdb2f78d597e20f440687ff42c417f6df"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "615e499eafc17a6a9169b5349deb369af3a8b35da946a7fae714433128f8e29f"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "8b0521aa5dacba325b8d1e6bcd4a10a8ff256b5c8f1f5377b7bee85764559b63"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "80df07bbe62643fb757d2bbdf2ade6eaeba82ed425a14e963067170cf0cdd361"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2996c9b395d7505bf7a7c344f819121d29c96558d5b46fbcc5002bf98cf82c6b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6e60241612baea9a9094e7f4115b38c3576d69ef28e0e2bc049136ef3fe0c079"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "94f4e2b1ade2696e7b5d18f76ab66eb38c49853fbc881dfde3bc0c8a1ef85f2b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "fe0e8f6a99464068786cd87224dc2e155431eef5f817528f7b332c54d00d1427"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "51cc5b2ba122a8306f4ea0cc2b0dea04a421487a5b5db2ddd733454e555db0a2"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9b6f8ab7fc1b25ee12c8c31c333343e5d0098288a677ff0a719c923647f982fe"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7fe030a02c0d53416b5c97c492f601c156b1045d3b98741485844aeacb820304"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "236716af0ae5edb371d680cf65018c31447f7f9c22e1e66b4a7e452189079dae"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "681745136bf65b84b693cddf936e75c7b7ed4090e21d25cf9a335611c194fbb7"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "be9fd25b2052ff67b08dd3561dfab3da6f4d8d893bf0acb8c927d1247e33c747"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\rack_transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "41d921ab01fdca1503400e0e65b754b178f39e6fd06db1b9cc161fec87779b9b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "6e75e85088ba935ff48851302069f90e1657f1955253ab8e392c6b852cc6ac4b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "3b1af9df1216b7aa58ba3d92fbcceef3c44850170d2f287ab699884b405dbfd4"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e0ac9764a1b96061fab6d02dcaa4f7dea8721d39f72b732a7aa645b4d7fbeb66"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1486b02613d3124d1ab4ce15c4cf1cad343944d649d7f871bc2a08d891de3888"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ec031273b9ad248a7270c817b242f6b9244f6cff687cc08a88d88be292dc05ac"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "341cfeea8c2772e1b78ba36d0843408abbb3d35b90234b4220d5e13e57017365"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "76ab60eeab059ef168483a900ae977901aa3b2ecbaa1edd73eff4d902d172b99"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "54a3a030e5c777e928e6e092e5b50c8315e34e5858cb884fa52a4bdb0206d80d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "20692c5ba8a8af90b29c5cfe26036df47bd34e16187e7e1dddb37dd4f22f1bd0"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "64372fdf9b1dd116dde7ccb0d096bdb68746d2552b41fdd8d06b1f3ce0d7a937"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e12484ca1c6b4f5d43b88f0323dd1859ea889f2370d54a861d016fc585c371f1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bde68e4ad4e924f7596f1733fc70bf46121d503a2deba12f2390893dafeb8c4b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ac58a255817371d5db616af48c5c574e609e266647a9f3b224b08724b5f92060"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9337e7445f3c3b694f54c2b3eac649e30997b6f9ea1cd17b26158eb4cad9f606"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "40d677bbe122a252bc358f00b0bca07776be6c8020d4ac63d63a0d6d9479600c"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a58074f87898e5ad64b5dc9a13fb98759d715d787e037b2bb9a12ac5db13adbe"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "285c297390c672c610c85ba237d40b4b9121d68125962b4196c164a0f9ae6684"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c74f5342125e24ddd43b44448cbdc6f6272494dac4ed8dd11382f3f10682be53"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f76e18d9fe612495a97144f90aaa86b1b1f9c03683faaacb21675e87e999a3b0"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7b6bdd8a64365fd7e1f6536c8d27929269186673267e96ee13448e018337da07"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "b876c7e55afbe21905cc71f4d151fc295e04e36c5ac58c0b98c1acf2046c1cbb"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-22\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "6e75e85088ba935ff48851302069f90e1657f1955253ab8e392c6b852cc6ac4b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4654,
+      "sha256": "b70ed3cda4d98f4b87340a3772050a48c365b01a2fd7859fad1e617222556a9d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c05010100a95f11777b8c8a3d964e363e59f1fcf27ac29d7dc209cf179fe4056"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dfc7b28df2c9a2dc1027df7d279bd780113b696c4856211c673ad27365798dd6"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4741bb28bd956ab691167a88c4c7e783a88320e814cff3720be72cd5578fda70"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "bd814bb526629a3dc79cb39f892d301bf58663df1ac483b017a89c53e74acd07"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2ab99b2dd352d65de5ed4b568a973ad9bbb4b0a420d6fa7d224f0505b502177e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "e54cb333c4b3e2d9918d5bd952503cc2f198a0e0e8d41f3c14ed1cdc6a1faf85"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d805c66821adcf4d81fa589ea01fc7a670a386bd02a63e91c190a8cd1832a971"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "263aef9e2ea649bfaa07d72f5d74873ac3810fab3428f815a32c797d59689c7e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1979969299235fbaa1ee2d46e2ce65d13157c7174f01ae7280261bfd3c09f4ca"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "ace8eb766c5ce97f3811a8081a9c5d53a5f01e527f1e3b45ecb48e72cd5f8d1b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a9f00e04c914c6927b34f8fdd699be16949c87b93dd90475e5230871562a1e8c"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "446f9119e89df6f2415f6e90a2765c7bad32a43cb09b2ab3a16334152f9e5528"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "203161427616372669ca581c015874f37d0728dda9be9137d77eb6f33dc0fd56"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9385ed4987fcf40f31a7c2cbabea8dfe0a5987a45ad0ba7c4d98274fd375f09e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "dc5836421834d49f5b3be080260fe0a6a9f7f04277b67ac0a119d7ff997ff58e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "b22312367552cd9c2b820501e08d8b6157108c0390980ec9e450829e7635040a"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "99c426e0a4215e5e1f8db492e06cb5bd0b0f2864b04a5a8066c121be0b8abe35"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "03af5673e51d959c0ae7e81aae39456a6e4c5325de042f26488afa0e259afaf7"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "a509701b0c130d8f308da43b9dc58b1d13a89ba13a310fbdfacd0337ab7c4536"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "5dcb7800a6d90bab719b9828b46800d750f6b6087ab75e8299f06ba3bdec25a2"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\rack_transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4630,
+      "sha256": "641c94b4b7afbe6676bc689b33772a20006853d6684135b5637af419be757fa1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\final-evaluation\\episodes.jsonl": {
+      "distinct": 4656,
+      "sha256": "d62c60562176df10c050196390b4e7e6edebe3c14d4b5669bda533066aada571"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1003\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "2f1469b484abdfb224a52e2eed22670eb58bea0a9afae22754e1626cde06a1bd"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1081\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c6a4c070078a08a947b74e72b34e7fe40f0512c381ac26e2bd6f838f5820c93c"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1158\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "6e69040b6c37ec26f68c4808cb70f7e7ac6ab4b3c303c78669b8787e61032ea7"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1235\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "9f1067ac9499387405184aae97da8153f1a59a26796a3151e47040c43c134560"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1312\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "22ff4e16406c1a2fab1f33817ac7f517eab46b99816ea46a7a56dadbd76509f1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1389\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1b111b3c40074a1103c00922169a76752349f66ac25e4ec63596acc61acf38bf"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1466\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "d359543afc2b51bbd434ddd8a08f3d8fd32b421fb678e5bbd86730476e8b8e4c"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-1543\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7ee4dfb752cc213ea9e6d3761c82d595d73e3734ef5d9a9649f5ebc35a84531a"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-155\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "67ae186b59023fc4c86b44a359a2182bda8fd459b4d81039d20ec036fb261050"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-232\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "82f70d6bf05a1d00f696bbb2664270a8562606f8239fb3ffea4ad060694822ce"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-309\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c0d1f6faaff64ddf6c3a30c53fb9ee45bec620a32196881303b55c5a4b6187e3"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-386\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f3a17fee7411a292fb6d7d788d44beacb27e739293cdd54393745bd039e5fb4b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-463\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "4d9f4e0ca5f1d333d0c2de107384fd05f5b9168c3d804b06196c9eb95fc3b27e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-541\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "aecf2365065940e9ffc531907e9d686cf4031287986704edbae48bae6611e16b"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-618\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "431f5a70fbd978751ac447394c96d52a0d879d87cc7b5c460cd32ca78a0f89f5"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-695\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c639af344370dc2a7ddf4a1cc6231979dd46f9834f500d29b4ac6f9aa8afb70a"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-772\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "7241a20cff6d47883beb38c5e641b0f78ed290e285a8bc0119889e3100a3b82d"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-78\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "c40dc9c09f0e4f7a4cc5a578761147a2ee09c58762925c623eda429a07b26dc0"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-849\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "f078694dc1dd03402f1f72f9e17ada79e8e26caa77bbbef2a0738131a43e5ae1"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\monitor-926\\episodes.jsonl": {
+      "distinct": 263,
+      "sha256": "1c2304fb95a91c9a5928cf83a9baaba7ed7b834bf941a2ada35c4e3ec063966e"
+    },
+    "build\\stage2a-rack-attention\\experiment\\runs\\seed-33\\transformer\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 4646,
+      "sha256": "4aa820965f813b47106080c23990010d9dd944e965c9fe61b9ea4f845171b455"
+    },
+    "build\\stage2a-rack-attention\\experiment\\transformer-profile-evaluation\\episodes.jsonl": {
+      "distinct": 120,
+      "sha256": "a41e79d2c06796fb3a220366cfa6289e025e6b3c35ed722c278325e8ddc30203"
+    },
+    "build\\stage2a-single\\crossing-final\\episodes.jsonl": {
+      "distinct": 1935,
+      "sha256": "a298c0a702759b5f44e1cbafb34e7bfda47c66746e3d093234a22b0e575bbb19"
+    },
+    "build\\stage2a-single\\crossing-selected\\episodes.jsonl": {
+      "distinct": 1956,
+      "sha256": "ef588dd1804277c902e6de0cc0873348009f3c21ea7607075543ec18baa39cdb"
+    },
+    "build\\stage2a-single\\run\\initial-evaluation\\episodes.jsonl": {
+      "distinct": 1085,
+      "sha256": "f964dbbbcab9030ebd59b65f6839ceb12481a1aee21e2930bd4b89a3ae343800"
+    },
+    "build\\stage2a-single\\run\\minimum-loss-evaluation\\episodes.jsonl": {
+      "distinct": 1962,
+      "sha256": "4275a8ee35d82d1151b50da61b67b2ebbddafea1482f3c113d64cddda66d52f5"
+    },
+    "build\\stage2a-single\\run\\selected-evaluation\\episodes.jsonl": {
+      "distinct": 1956,
+      "sha256": "3c9734c514ad26f147047ff3b145098c5c0b12bf66211bfb13a2e2ba827f7c4b"
+    }
+  },
+  "previous_distinct": 77333,
+  "draws": 5598,
+  "rejections": {
+    "test_partition": 569,
+    "previous_rack": 28,
+    "fresh_duplicate": 1
+  },
+  "racks_sha256": "2a034187cdd3152245c98a62dab88991bacb02f165ee76d1398d5036b8e33e14",
+  "split_rule": "rack_split from pretraining/data.py; pilot_data.generate_pilot reserves only test-assigned racks"
+}

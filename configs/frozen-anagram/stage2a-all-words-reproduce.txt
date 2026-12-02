@@ -1,0 +1,2 @@
+.\.venv\Scripts\python.exe tools/all_words_beam.py --output build/all-words-replay
+.\.venv\Scripts\python.exe tools/all_words_grade.py --output build/all-words-replay

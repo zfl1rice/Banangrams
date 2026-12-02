@@ -1,0 +1,4 @@
+From the repository root with the archived inputs and frozen localhost Ollama models. Use a new path for a fresh run, or the existing path to resume without reissuing logged requests.
+.\.venv\Scripts\python.exe tools/anagram_100.py --output build/local-anagram-100-replay
+Offline reporting only:
+.\.venv\Scripts\python.exe tools/anagram_100_report.py --output build/local-anagram-100-replay
