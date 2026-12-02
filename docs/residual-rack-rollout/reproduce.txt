@@ -1,0 +1,7 @@
+﻿From the experiment checkout, restore the archived build inputs at the paths recorded in config.json, fetch the six frozen Git LFS weights, and use the CUDA Python environment from configs/stage2a/requirements-cu130.txt. Use a fresh build/residual-rack-rollout-v1 output location.
+
+python -m unittest discover -s tools -p test_residual_rollout.py
+python -u tools/residual_rollout.py
+python tools/residual_report.py
+
+For this linked-worktree run, the working directory was the archive-holding repository root. The interpreter was .\.venv\Scripts\python.exe and script paths were build/rollout-worktree/tools/residual_rollout.py and build/rollout-worktree/tools/residual_report.py. Per-seed residual-beams JSONL files record each cached rack-length result with spellings, generator scores and CNN logits. Trajectories record committed rounds, predicted validity, expected scores, residual inventory and newly sourced spellings.

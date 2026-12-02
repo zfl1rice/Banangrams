@@ -1,0 +1,127 @@
+{
+  "B empties with a nonword": {
+    "index": 0,
+    "seed": 11,
+    "rack": "CCDEEGGHLNOOQRRRSTTUV",
+    "id": "9070854cef6da385963b99a9f2fbbf068c17b2822d21d4bf2487972b4135227d",
+    "A": [
+      {
+        "words": [
+          "GROUT",
+          "LEVERS",
+          "THRONG"
+        ],
+        "remaining": "CCDQ",
+        "invalid_words": []
+      },
+      {
+        "words": [
+          "QD"
+        ],
+        "remaining": "CC",
+        "invalid_words": [
+          "QD"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "words": [
+          "GROUT",
+          "LEVERS",
+          "THRONG"
+        ],
+        "remaining": "CCDQ",
+        "invalid_words": []
+      },
+      {
+        "words": [
+          "CC"
+        ],
+        "remaining": "DQ",
+        "invalid_words": [
+          "CC"
+        ]
+      },
+      {
+        "words": [
+          "DQ"
+        ],
+        "remaining": "",
+        "invalid_words": [
+          "DQ"
+        ]
+      }
+    ]
+  },
+  "Both stop with one tile": {
+    "index": 3,
+    "seed": 11,
+    "rack": "AADEEHHIIMQXY",
+    "id": "6f237f63736a9602894cd1329cc1fbd5a76bd1862e6b60188dde0e6c24ca75e9",
+    "A": [
+      {
+        "words": [
+          "HIED",
+          "MAXI",
+          "YEAH"
+        ],
+        "remaining": "Q",
+        "invalid_words": []
+      }
+    ],
+    "B": [
+      {
+        "words": [
+          "HIED",
+          "MAXI",
+          "YEAH"
+        ],
+        "remaining": "Q",
+        "invalid_words": []
+      }
+    ]
+  },
+  "B gains a valid clear": {
+    "index": 4,
+    "seed": 11,
+    "rack": "AAABEEEEFGGHIILLMOUWX",
+    "id": "d793bab2fc49249e3803b8041d6c1a8c84c0535ed57e40e673370f782771cf36",
+    "A": [
+      {
+        "words": [
+          "BEAUX",
+          "IMAGO",
+          "WHEELIE"
+        ],
+        "remaining": "AFGL",
+        "invalid_words": []
+      },
+      {
+        "words": [
+          "FAG"
+        ],
+        "remaining": "L",
+        "invalid_words": []
+      }
+    ],
+    "B": [
+      {
+        "words": [
+          "BEAUX",
+          "IMAGO",
+          "WHEELIE"
+        ],
+        "remaining": "AFGL",
+        "invalid_words": []
+      },
+      {
+        "words": [
+          "FLAG"
+        ],
+        "remaining": "",
+        "invalid_words": []
+      }
+    ]
+  }
+}

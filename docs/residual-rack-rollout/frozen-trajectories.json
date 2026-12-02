@@ -1,0 +1,38 @@
+{
+  "11": {
+    "additional_generation_and_cnn_seconds": 15.447229100042023,
+    "generated_length_lists": 7245,
+    "selector_seconds": 5.94083529956697,
+    "refresh_requests": {
+      "B0": 4486,
+      "B3": 4469
+    },
+    "unique_refreshed_racks": 2645,
+    "trajectory_sha256": "24e9a5d11099fc6d81b332c1855c484dfbca8da471ad5fe1f0ba32e17409c8eb",
+    "residual_beams_sha256": "5908c40d6d3d514e0251349c2689d4be2c224ba016042fd6ff53ac752a250a72"
+  },
+  "22": {
+    "additional_generation_and_cnn_seconds": 15.378188200018485,
+    "generated_length_lists": 7482,
+    "selector_seconds": 6.388974299712572,
+    "refresh_requests": {
+      "B0": 4617,
+      "B3": 4589
+    },
+    "unique_refreshed_racks": 2714,
+    "trajectory_sha256": "cecc9295c596cd4338e49d149e056cc5fb20cbc30e4ab37f0fedd5ce0aa6f5e9",
+    "residual_beams_sha256": "02d941fb844acf2462a78b5297d1bdd1fcfdc3fc81094833ee1f957a765848a1"
+  },
+  "33": {
+    "additional_generation_and_cnn_seconds": 14.513397699964116,
+    "generated_length_lists": 7103,
+    "selector_seconds": 5.9615074994799215,
+    "refresh_requests": {
+      "B0": 4437,
+      "B3": 4410
+    },
+    "unique_refreshed_racks": 2610,
+    "trajectory_sha256": "3b5abb7d9a3f0a5837ba6db046d3674f5c0bfc7691f9c7bdf7e2a11d845a864f",
+    "residual_beams_sha256": "4cf66412d4cc8f63f0dcac32e55149cd2c8e1ed9d3c3e4d7922bdb784e07150f"
+  }
+}
