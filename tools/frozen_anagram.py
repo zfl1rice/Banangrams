@@ -286,7 +286,7 @@ def load_pair(seed):
     for row in json.loads(MANIFEST.read_text()):
         if row['seed'] != seed:
             continue
-        path = Path(row['path'])
+        path = MANIFEST.parents[2] / row['path']
         with path.open('rb') as stream:
             if hashlib.file_digest(stream, 'sha256').hexdigest() != row['sha256']:
                 raise ValueError(f'Weight digest mismatch for {path}')

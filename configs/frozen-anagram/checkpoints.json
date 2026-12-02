@@ -2,43 +2,61 @@
   {
     "seed": 11,
     "role": "generator",
-    "path": "build/stage2a-depth-5-8-12/experiment/60000/11/C/step-60000.pt",
-    "sha256": "c4b20bbe01a5b6bce959e8c51ddcb53ae8f3e20fe72e0f8c66021ba497fb1de5",
-    "bytes": 10301143
+    "path": "models/frozen-anagram/11/generator.pt",
+    "sha256": "20bad9496b650322753077e362220bde257b6deff73872592cb0d3a0dbe6ae82",
+    "bytes": 2154827,
+    "archive_path": "build/stage2a-depth-5-8-12/experiment/60000/11/C/step-60000.pt",
+    "archive_sha256": "c4b20bbe01a5b6bce959e8c51ddcb53ae8f3e20fe72e0f8c66021ba497fb1de5",
+    "archive_bytes": 10301143
   },
   {
     "seed": 11,
     "role": "recognizer",
-    "path": "build/stage2a-r3-refresh-12/experiment/cnn/11/R2/step-30000.pt",
-    "sha256": "bd5e617a2386050e10f148cee88b151868f87c9697bfdf38f0e5f4c4ad13653e",
-    "bytes": 15475497
+    "path": "models/frozen-anagram/11/recognizer.pt",
+    "sha256": "8000282ff8f038dc8c0167c85664eb88d7de105839748c07a3c8bffd6aefd25d",
+    "bytes": 3034485,
+    "archive_path": "build/stage2a-r3-refresh-12/experiment/cnn/11/R2/step-30000.pt",
+    "archive_sha256": "bd5e617a2386050e10f148cee88b151868f87c9697bfdf38f0e5f4c4ad13653e",
+    "archive_bytes": 15475497
   },
   {
     "seed": 22,
     "role": "generator",
-    "path": "build/stage2a-depth-5-8-12/experiment/60000/22/C/step-60000.pt",
-    "sha256": "ebe9981e0fb27be47f21ae8b30375c9801daeb86cd83a36f487c3f9c36d3cfa3",
-    "bytes": 10300887
+    "path": "models/frozen-anagram/22/generator.pt",
+    "sha256": "8b5d365d6291448b69d953b780f7a6d88624bcd841ff2bc09f755fea0e02624d",
+    "bytes": 2154827,
+    "archive_path": "build/stage2a-depth-5-8-12/experiment/60000/22/C/step-60000.pt",
+    "archive_sha256": "ebe9981e0fb27be47f21ae8b30375c9801daeb86cd83a36f487c3f9c36d3cfa3",
+    "archive_bytes": 10300887
   },
   {
     "seed": 22,
     "role": "recognizer",
-    "path": "build/stage2a-r3-refresh-12/experiment/cnn/22/R2/step-30000.pt",
-    "sha256": "8df20cd877cc36afcb87599f05edc6d47462efe287fb3d5c75082e95c7f0d363",
-    "bytes": 15492073
+    "path": "models/frozen-anagram/22/recognizer.pt",
+    "sha256": "113bf64b6ca63785ef6c540c29de9e507320a1d0ba073c0eb36470de47a96593",
+    "bytes": 3034485,
+    "archive_path": "build/stage2a-r3-refresh-12/experiment/cnn/22/R2/step-30000.pt",
+    "archive_sha256": "8df20cd877cc36afcb87599f05edc6d47462efe287fb3d5c75082e95c7f0d363",
+    "archive_bytes": 15492073
   },
   {
     "seed": 33,
     "role": "generator",
-    "path": "build/stage2a-depth-5-8-12/experiment/60000/33/C/step-60000.pt",
-    "sha256": "37863d0a97d569f4491a7706a2c3d2551d78bc07f7bbed1bdb6b2f53b27ded43",
-    "bytes": 10300951
+    "path": "models/frozen-anagram/33/generator.pt",
+    "sha256": "bf8173022648859a81ce492a2a632e78e8834204d2ddc49f41c59cd2154b3be5",
+    "bytes": 2154827,
+    "archive_path": "build/stage2a-depth-5-8-12/experiment/60000/33/C/step-60000.pt",
+    "archive_sha256": "37863d0a97d569f4491a7706a2c3d2551d78bc07f7bbed1bdb6b2f53b27ded43",
+    "archive_bytes": 10300951
   },
   {
     "seed": 33,
     "role": "recognizer",
-    "path": "build/stage2a-r3-refresh-12/experiment/cnn/33/R2/step-30000.pt",
-    "sha256": "7734f5f8f7556bf6debb2d658463d29d2650df9acd0478b07880d5922f36b07c",
-    "bytes": 15491241
+    "path": "models/frozen-anagram/33/recognizer.pt",
+    "sha256": "01b57f97f4cfe5aa8060d2efaf266dada9f1153dc5839f7132c379f21a360255",
+    "bytes": 3034485,
+    "archive_path": "build/stage2a-r3-refresh-12/experiment/cnn/33/R2/step-30000.pt",
+    "archive_sha256": "7734f5f8f7556bf6debb2d658463d29d2650df9acd0478b07880d5922f36b07c",
+    "archive_bytes": 15491241
   }
 ]

@@ -2,3 +2,4 @@
 data/lexicon/words.txt text eol=lf
 docs/word-list-notices.txt text eol=lf
 tests/lexicon_file_check.cpp text eol=lf
+models/frozen-anagram/**/*.pt filter=lfs diff=lfs merge=lfs -text
