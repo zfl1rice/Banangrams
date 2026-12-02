@@ -1,0 +1,7 @@
+﻿From the experiment checkout with the frozen local archives under build/, CUDA dependencies installed, and Git LFS weights downloaded, run in PowerShell:
+python -m unittest discover -s tools -p test_shared_play.py
+python tools/pair_calibrate.py
+python tools/pair_select.py
+python tools/pair_grade.py
+
+Run with a new build/shared-tile-pair-search-v1 output directory. In a linked worktree, run from the archive-holding root and use the worktree paths to the scripts. The files under configs/frozen-anagram/ supply checkpoint and evaluation-cache hashes.

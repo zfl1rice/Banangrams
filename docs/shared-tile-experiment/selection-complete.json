@@ -1,0 +1,17 @@
+{
+  "11": {
+    "greedy_seconds": 0.5742864995991113,
+    "pair_search_seconds": 1.4432243001356255,
+    "selection_sha256": "4fcabe96004ec1226604f7d5062139759c02fe1ed3bcb9d8e8a861fd28169cdd"
+  },
+  "22": {
+    "greedy_seconds": 0.585590699716704,
+    "pair_search_seconds": 1.4456736000720412,
+    "selection_sha256": "e874061ffde9160ede0d9ea9ada4504e25db4068de15d91faf3295ec14e84de7"
+  },
+  "33": {
+    "greedy_seconds": 0.580181099663605,
+    "pair_search_seconds": 1.4515107000916032,
+    "selection_sha256": "3776c3b9760dd74134ca6a0dd0fef2b88c7c4e27c58861f609ae6e0985ba2967"
+  }
+}

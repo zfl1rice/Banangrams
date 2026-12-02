@@ -1,0 +1,38 @@
+{
+  "main": "a4f010136a6b2cb7dd6cd720752573744b443054",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "beam_width": 50,
+  "development": 500,
+  "evaluation": 5000,
+  "shared_original_rack": true,
+  "dev_sha256": "9fd689e17e51fb8efafb189a599f78809609e4e5ba3355f6bed4133ee3c07ebb",
+  "lexicon_sha256": "c3dd133b4e3fc6ebba7f65df38d2fb950a9caababa85c3396f7b872affa6d967",
+  "checkpoints_sha256": "116bfacb6f2413d10e682074cc46dec1965ec7a5bfa31ab425000650c19d9a3c",
+  "fresh_racks_sha256": "2a034187cdd3152245c98a62dab88991bacb02f165ee76d1398d5036b8e33e14",
+  "beam_hash_manifest_sha256": "f14ece9d09d4ae1922ff4fc857633647a805a50da6c302522a040907ec4c88fd",
+  "objective": "Mean candidate-occurrence logistic NLL plus 0.5e-4 times squared parameter norm; standardized raw logit, eight intercepts, no global intercept",
+  "selection": "Expected tiles: p*length for single, p*(2*length) for copy, product of probabilities times total length for distinct words. Exact ties favor fewer words then lexicographic tuple.",
+  "bootstrap": {
+    "seed": 2026120101,
+    "repetitions": 10000,
+    "unit": "whole rack, retaining three seed pairs"
+  },
+  "bins": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "examples": "first occurrence in original rack order, then seed order, per category"
+}

@@ -1,0 +1,19 @@
+{
+  "calibration.json": "cc67ad8c015ac8f4bc3cb50c95651550060618929259eca0e9629ff0fa468fcf",
+  "config.json": "d728c7873184ee39b6a5594cca683da4c73e627678b88f137d28f8a8876ae243",
+  "dev-11.jsonl": "52fad30940ed1640e7b7773a0f8b62252ae13f18bbc59ec4b6e3c2e26ef70144",
+  "dev-22.jsonl": "2cf58cc1d76368815a0d34f627fba299992cd5ba03bb0dfb5960fa0821dd52fd",
+  "dev-33.jsonl": "9340d0ed069dc9786ba8b34a7b0ee55000d5bebfe93184a3c43ce311fd400147",
+  "lexicon-ceilings.csv": "13a299c0e8600b8c3dcc39123fa5baed05cc2e88bc4e0fb4690dca8c8ed119f2",
+  "pair-validity.csv": "261b34e844f4a74545ddeba6d7cff1905e8633de0a0a87f7f6ad6b20821191ae",
+  "per-rack.csv": "a7507738ca58ce472b94483049fc73863ef4a6a868b9119c5f9848e260d5afa9",
+  "rack-sizes.csv": "8cd2a67d550a23b03a7f494dd60f31ab577ce00d94601683cd6225d250b763f3",
+  "report.md": "fed6d2f25e66446c4bd9cb4c09cabc68a119bbe719f1452873e3a80a93e2d668",
+  "reproduce.txt": "f47ee16b416cf112fdff390e839f1a7d1ec9bdb0f9471d6cebda2e6b180adae7",
+  "results.json": "bef83211d7972b0a9a915d349a1e906e5e9d6ffee35b9c77436205d1ab369de0",
+  "selection-complete.json": "a030cb1c86ad212769bfa78121090502e9ae0da00a7d0d4f2aaae268eb9f4f47",
+  "selections-11.jsonl": "4fcabe96004ec1226604f7d5062139759c02fe1ed3bcb9d8e8a861fd28169cdd",
+  "selections-22.jsonl": "e874061ffde9160ede0d9ea9ada4504e25db4068de15d91faf3295ec14e84de7",
+  "selections-33.jsonl": "3776c3b9760dd74134ca6a0dd0fef2b88c7c4e27c58861f609ae6e0985ba2967",
+  "summary.csv": "7364c8e847d0e9a3d469ff47916ab46b2799b6c875b2074df78d366ce7bd788f"
+}
