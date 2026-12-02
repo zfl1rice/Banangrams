@@ -1,0 +1,8 @@
+﻿Start from the experiment branch with Git LFS weights available. Restore the original two-word archive and 5,000-rack beam caches at the paths used by tools/pair_calibrate.py. From the archive-holding repository root use the pinned Python environment and an unused build/shared-tile-triples-v1 directory.
+
+python -m unittest discover -s tools -p test_three_word.py
+python tools/triple_run.py
+python tools/triple_grade.py
+python tools/triple_report.py
+
+In the linked worktree used for the recorded run the command prefix was .\.venv\Scripts\python.exe and the scripts were under build/three-word-worktree/tools/. The six frozen model-pair files are verified once, while archived local beam inference supplies all candidates. Each selection JSONL preserves original rack order. The witnesses JSONL stores lexicon and per-seed beam witnesses in [two-word, three-word] order. per-rack.csv gives clear feasibility and derives each bonus ceiling from the associated tile maximum.
